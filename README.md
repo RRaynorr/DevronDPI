@@ -4,7 +4,7 @@
 
 🇬🇧 **English** &nbsp;|&nbsp; 🇹🇷 [Türkçe](README.tr.md) &nbsp;·&nbsp; 💻 [Windows](#windows-devrondpiexe) &nbsp;|&nbsp; 📱 [Android](#android-devrondpiapk)
 
-[![Windows](https://img.shields.io/badge/WINDOWS-10%2F11%20x64%20%26%20ARM64-0078D6?style=for-the-badge&logo=windows11&logoColor=white)](../../releases/latest) [![Android](https://img.shields.io/badge/ANDROID-10%2B%20Rootless-3DDC84?style=for-the-badge&logo=android&logoColor=black)](../../releases/latest) [![Release](https://img.shields.io/github/v/release/RRaynorr/DevronDPI?style=for-the-badge&logo=github&label=RELEASE&color=10B981)](../../releases/latest) [![Downloads](https://img.shields.io/github/downloads/RRaynorr/DevronDPI/total?style=for-the-badge&label=DOWNLOADS&color=E11D48)](../../releases) [![VirusTotal PC v1.4.1](https://img.shields.io/badge/VirusTotal_PC_v1.4.1-2%2F69-yellow?style=for-the-badge&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/9bf87a1afe40bbd6ea9d6ba4b8d5aafe1a3080898145a40153249e9f58d547e3) [![VirusTotal Android v1.4](https://img.shields.io/badge/VirusTotal_Android_v1.4-0%2F67-10B981?style=for-the-badge&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/99b91ba14c346b4d03b6f032baf1af260f3524872762f9cc15cf1e644aa369f9)
+[![Windows](https://img.shields.io/badge/WINDOWS-10%2F11%20x64%20%26%20ARM64-0078D6?style=for-the-badge&logo=windows11&logoColor=white)](../../releases/latest) [![Android](https://img.shields.io/badge/ANDROID-10%2B%20Rootless-3DDC84?style=for-the-badge&logo=android&logoColor=black)](../../releases/latest) [![Release](https://img.shields.io/github/v/release/RRaynorr/DevronDPI?style=for-the-badge&logo=github&label=RELEASE&color=10B981)](../../releases/latest) [![Downloads](https://img.shields.io/github/downloads/RRaynorr/DevronDPI/total?style=for-the-badge&label=DOWNLOADS&color=E11D48)](../../releases) [![VirusTotal PC v1.4.2](https://img.shields.io/badge/VirusTotal_PC_v1.4.2-2%2F69-yellow?style=for-the-badge&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/55a065053d25fe9986214ed65bce286ac7c232906e170ace699e88a59ca1c159) [![VirusTotal Android v1.4.2](https://img.shields.io/badge/VirusTotal_Android_v1.4.2-0%2F67-10B981?style=for-the-badge&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/4c42c1d205f567b6430f5276d21f8ec6bd0b7d1f1bfb6ca240b144c7d7df0ff8)
 
 **[⬇ Download the latest release (Windows `.exe` & Android `.apk`)](../../releases/latest)**
 
@@ -29,7 +29,8 @@ Nothing to install — run `DevronDPI.exe` and press **CONNECT**. Works on **Win
 - **Encrypted DNS (DoH) & Preferred DNS.** Choose **Auto, Yandex, OpenDNS, AdGuard, Quad9 or Cloudflare**, and toggle **Encrypted DNS (DoH)** to tunnel system DNS over HTTPS with automatic failover and LAN/Captive Portal exemption.
 - **Anycast access bridge.** Routes directly blocked provider IPs (`1.1.1.1`, `9.9.9.9`, etc.) to a certificate-verified alternative Anycast IP of the same provider.
 - **Driverless System Proxy Mode (ARM64 & non-admin PCs).** Run locally via loopback proxy without the WinDivert driver or admin rights (auto-enabled on Windows ARM64).
-- **Visual Selected Apps picker.** Pick running apps with icons and live search under **Settings → Selected apps** to protect only chosen apps, or clear to protect the entire system.
+- **Visual Selected Apps picker (Include / Exclude).** Pick running apps with icons and live search under **Settings → Selected apps** to protect only chosen apps, exclude selected apps (e.g. banking apps or games), or clear to protect the entire system.
+- **Site rules & network profiles.** View, remove or reset saved per-site rules and remembered networks with human-readable names under **Settings → Site rules & network profiles**.
 - **4-stage Connection X-Ray & 8-site Quick Test.** Live timings for `1. DNS → 2. TCP → 3. TLS SNI → 4. 24 KB Flow`, parallel **8-site Quick Test**, and verified **Apply Working Rule** / **Add to Exempt List** actions.
 - **Game, anti-cheat, public & custom exemptions.** Passes `.gov`, `.edu` and gaming/anti-cheat backends (`Riot/Vanguard`, `Steam`, `Battle.net`, `EasyAntiCheat`, `BattlEye`) untouched; add your own domains under **Settings → Exempt sites**.
 - **Tracker & ad shield (optional, 0 ms).** Blocks known ad, tracker and telemetry domains locally without decrypting HTTPS or installing certificates, with a live blocked counter on Home.
@@ -61,12 +62,12 @@ Standalone **rootless** Material 3 app for **Android 10+** (`3.5 MB` signed APK 
 ### Key features (Android)
 
 - **Rootless on-device DPI bypass.** Splits TLS `ClientHello` records & TCP segments locally, blocks QUIC (UDP 443) so browsers and Discord fall back to TCP TLS, and prevents dual-stack 4G/5G IPv6 DPI leaks.
-- **Per-app protection.** Choose exactly which apps go through DevronDPI with icons and search, or protect all apps.
-- **Preferred DNS & fast cache.** Pick **Auto, Yandex, OpenDNS, AdGuard, Quad9 or Cloudflare** with non-standard-port fallback and instant local response caching.
+- **Per-app protection (Include / Exclude).** Choose which apps go through DevronDPI — or exclude selected apps while protecting everything else — with icons and search.
+- **Encrypted DNS (DoH) & Preferred DNS.** Pick **Auto, Yandex, OpenDNS, AdGuard, Quad9 or Cloudflare**, with optional RFC 8484 **Encrypted DNS (DoH)**, non-standard-port fallback, instant local caching and automatic cache refresh when switching networks.
 - **Tracker & ad shield.** Toggle local 0-ms ad/tracker blocking with live protected-flow and blocked counters.
 - **4-stage Connection X-Ray & parallel 8-site test.** Tap the pulse icon in the top bar to probe any domain or run a parallel 8-site benchmark with one-click copy.
 - **Quick Settings tile & auto-start on boot.** Toggle DevronDPI directly from Android's notification shade or start automatically when your phone boots.
-- **5 languages, Dark/Light/System theme & signed rules.** English, Turkish, Russian, Persian (RTL) and Spanish, Material 3 themes, live logs viewer, and shared RSA-2048 signed `rules.json` updates.
+- **5 languages, Dark/Light/System theme, update checks & signed rules.** English, Turkish, Russian, Persian (RTL) and Spanish, Material 3 themes, live logs viewer, in-app update notifications and shared RSA-2048 signed `rules.json` updates.
 
 ### Android installation
 
@@ -80,7 +81,7 @@ Standalone **rootless** Material 3 app for **Android 10+** (`3.5 MB` signed APK 
 
 - **General IP blocks can't be bypassed.** If a site is directly blocked by IP (aside from supported Anycast providers), no DPI tool can open it; you need a VPN. DevronDPI detects this and tells you.
 - **"Connected" doesn't guarantee every site.** It means the test sites are reachable.
-- **Encrypted DNS (DoH) is optional.** Turn on **Encrypted DNS (DoH)** in Windows Settings to encrypt system DNS lookups over HTTPS. When off, system DNS queries go over UDP to your selected DNS server (local/LAN names automatically bypass DoH).
+- **Encrypted DNS (DoH) is optional.** Turn on **Encrypted DNS (DoH)** in Settings (Windows & Android) to encrypt DNS lookups over HTTPS. When off, DNS queries go over UDP to your selected DNS server (local/LAN names automatically bypass DoH).
 - **On company or school networks,** DNS redirection may stop internal hostnames from resolving.
 - **The QUIC block** may affect VPNs that use UDP 443.
 - **Android VPN slot:** Android allows only one active `VpnService` at a time, so DevronDPI cannot run simultaneously with another VPN app on Android.

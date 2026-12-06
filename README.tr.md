@@ -4,7 +4,7 @@
 
 🇬🇧 [English](README.md) &nbsp;|&nbsp; 🇹🇷 **Türkçe** &nbsp;·&nbsp; 💻 [Windows](#windows-devrondpiexe) &nbsp;|&nbsp; 📱 [Android](#android-devrondpiapk)
 
-[![Windows](https://img.shields.io/badge/WINDOWS-10%2F11%20x64%20%26%20ARM64-0078D6?style=for-the-badge&logo=windows11&logoColor=white)](../../releases/latest) [![Android](https://img.shields.io/badge/ANDROID-10%2B%20Root'suz-3DDC84?style=for-the-badge&logo=android&logoColor=black)](../../releases/latest) [![Sürüm](https://img.shields.io/github/v/release/RRaynorr/DevronDPI?style=for-the-badge&logo=github&label=S%C3%9CR%C3%9CM&color=10B981)](../../releases/latest) [![İndirme](https://img.shields.io/github/downloads/RRaynorr/DevronDPI/total?style=for-the-badge&label=%C4%B0ND%C4%B0RME&color=E11D48)](../../releases) [![VirusTotal PC v1.4.1](https://img.shields.io/badge/VirusTotal_PC_v1.4.1-2%2F69-yellow?style=for-the-badge&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/9bf87a1afe40bbd6ea9d6ba4b8d5aafe1a3080898145a40153249e9f58d547e3) [![VirusTotal Android v1.4](https://img.shields.io/badge/VirusTotal_Android_v1.4-0%2F67-10B981?style=for-the-badge&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/99b91ba14c346b4d03b6f032baf1af260f3524872762f9cc15cf1e644aa369f9)
+[![Windows](https://img.shields.io/badge/WINDOWS-10%2F11%20x64%20%26%20ARM64-0078D6?style=for-the-badge&logo=windows11&logoColor=white)](../../releases/latest) [![Android](https://img.shields.io/badge/ANDROID-10%2B%20Root'suz-3DDC84?style=for-the-badge&logo=android&logoColor=black)](../../releases/latest) [![Sürüm](https://img.shields.io/github/v/release/RRaynorr/DevronDPI?style=for-the-badge&logo=github&label=S%C3%9CR%C3%9CM&color=10B981)](../../releases/latest) [![İndirme](https://img.shields.io/github/downloads/RRaynorr/DevronDPI/total?style=for-the-badge&label=%C4%B0ND%C4%B0RME&color=E11D48)](../../releases) [![VirusTotal PC v1.4.2](https://img.shields.io/badge/VirusTotal_PC_v1.4.2-2%2F69-yellow?style=for-the-badge&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/55a065053d25fe9986214ed65bce286ac7c232906e170ace699e88a59ca1c159) [![VirusTotal Android v1.4.2](https://img.shields.io/badge/VirusTotal_Android_v1.4.2-0%2F67-10B981?style=for-the-badge&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/4c42c1d205f567b6430f5276d21f8ec6bd0b7d1f1bfb6ca240b144c7d7df0ff8)
 
 **[⬇ Son sürümü indir (Windows `.exe` ve Android `.apk`)](../../releases/latest)**
 
@@ -29,7 +29,8 @@ Kurulum gerektirmez — `DevronDPI.exe` dosyasını çalıştırın ve **BAĞLAN
 - **Şifreli DNS (DoH) ve Tercih Edilen DNS.** **Otomatik, Yandex, OpenDNS, AdGuard, Quad9 veya Cloudflare** seçebilir, isteğe bağlı **Şifreli DNS (DoH)** ile sistem DNS sorgularını HTTPS üzerinden şifreli iletebilirsiniz (otomatik yedekleme ve yerel ağ/Captive Portal muafiyetiyle).
 - **Anycast erişim köprüsü.** Doğrudan engelli sağlayıcı IP adreslerini (`1.1.1.1`, `9.9.9.9` vb.) aynı sağlayıcıya ait sertifika doğrulamalı alternatif Anycast IP adresine yönlendirir.
 - **Sürücüsüz Sistem Proxy Modu (ARM64 ve yönetici izinsiz PC'ler).** WinDivert sürücüsü ve yönetici izni gerekmeden yerel loopback proxy üzerinden çalışır (Windows ARM64 cihazlarda otomatik etkinleşir).
-- **Görsel Seçili Uygulamalar.** **Ayarlar → Seçili uygulamalar** ekranında açık programları simgeleri ve anlık aramayla işaretleyip yalnızca istediğiniz uygulamaları koruyabilir veya listeyi temizleyerek tüm sistemi koruyabilirsiniz.
+- **Görsel Seçili Uygulamalar (Sadece seçilenler / Seçilenler hariç).** **Ayarlar → Seçili uygulamalar** ekranında açık programları simgeleri ve anlık aramayla işaretleyip yalnızca seçilenleri koruyabilir, seçilenleri (ör. bankacılık veya oyun uygulamaları) hariç tutabilir ya da listeyi temizleyerek tüm sistemi koruyabilirsiniz.
+- **Site kuralları ve ağ profilleri.** **Ayarlar → Site kuralları ve ağ profilleri** ekranında kayıtlı site kurallarını ve hatırlanan ağları okunaklı adlarla görüp tek tek silebilir veya sıfırlayabilirsiniz.
 - **4 aşamalı Engel Röntgeni ve 8 sitelik Hızlı Test.** `1. DNS → 2. TCP → 3. TLS SNI → 4. 24 KB Akış` canlı süreleri, paralel **8 sitelik Hızlı Test** ve doğrulanan **Çalışan Kuralı Uygula** / **Muafiyet Listesine Ekle** aksiyonları.
 - **Oyun, anti-cheat, kamu ve özel muafiyet listesi.** `.gov`, `.edu` ve oyun/anti-cheat servislerini (`Riot/Vanguard`, `Steam`, `Battle.net`, `EasyAntiCheat`, `BattlEye`) otomatik doğrudan geçirir; **Ayarlar → Muafiyet listesi** üzerinden kendi alan adlarınızı ekleyebilirsiniz.
 - **İzleyici & reklam koruması (isteğe bağlı, 0 ms).** Bilinen reklam, izleme ve telemetri alan adlarını HTTPS şifresini kırmadan ve sertifika kurmadan yerel olarak engeller; ana ekranda canlı sayaç gösterir.
@@ -61,12 +62,12 @@ Kurulum gerektirmez — `DevronDPI.exe` dosyasını çalıştırın ve **BAĞLAN
 ### Öne çıkan özellikler (Android)
 
 - **Root'suz cihaz içi DPI koruması.** TLS `ClientHello` kayıtlarını ve TCP parçalarını cihaz içinde böler, QUIC (UDP 443) trafiğini düşürerek tarayıcı ve Discord'un TCP TLS kullanmasını sağlar ve çift yığınlı 4G/5G ağlarda IPv6 DPI sızıntısını engeller.
-- **Uygulama bazlı koruma.** Simgeleri ve arama kutusuyla yalnızca istediğiniz uygulamaları seçebilir veya tüm uygulamaları koruyabilirsiniz.
-- **Tercih edilen DNS ve hızlı önbellek.** Standart dışı port yedeği ve anlık yerel yanıt önbelleğiyle **Otomatik, Yandex, OpenDNS, AdGuard, Quad9 veya Cloudflare** seçin.
+- **Uygulama bazlı koruma (Sadece seçilenler / Seçilenler hariç).** Simgeleri ve arama kutusuyla yalnızca seçilen uygulamaları koruyabilir, seçilenleri hariç tutabilir veya tüm uygulamaları koruyabilirsiniz.
+- **Şifreli DNS (DoH) ve Tercih Edilen DNS.** **Otomatik, Yandex, OpenDNS, AdGuard, Quad9 veya Cloudflare** seçin; isteğe bağlı RFC 8484 **Şifreli DNS (DoH)**, standart dışı port yedeği, anlık yerel önbellek ve ağ değişiminde otomatik önbellek yenilemeyle kullanın.
 - **İzleyici & reklam koruması.** Tek anahtarla 0 ms yerel reklam/izleyici engeli ve ana ekranda canlı korunan/engellenen sayaçları.
 - **4 aşamalı Bağlantı Röntgeni ve paralel 8 sitelik test.** Üst çubuktaki nabız simgesinden istediğiniz siteyi test edin veya paralel 8 sitelik toplu test çalıştırıp raporu tek dokunuşla kopyalayın.
 - **Hızlı Ayarlar kutucuğu ve açılışta başlatma.** Bildirim panelinden tek dokunuşla açıp kapatın veya telefon açıldığında otomatik başlatın.
-- **5 dil, Koyu/Açık/Sistem teması ve imzalı kurallar.** İngilizce, Türkçe, Rusça, Farsça (RTL) ve İspanyolca, Material 3 temalar, canlı kayıt ekranı ve ortak RSA-2048 imzalı `rules.json` güncellemeleri.
+- **5 dil, Koyu/Açık/Sistem teması, güncelleme bildirimi ve imzalı kurallar.** İngilizce, Türkçe, Rusça, Farsça (RTL) ve İspanyolca, Material 3 temalar, canlı kayıt ekranı, uygulama içi güncelleme kontrolü ve ortak RSA-2048 imzalı `rules.json` güncellemeleri.
 
 ### Android kurulumu
 
@@ -80,7 +81,7 @@ Kurulum gerektirmez — `DevronDPI.exe` dosyasını çalıştırın ve **BAĞLAN
 
 - **Genel IP engelini aşamaz.** Bir site doğrudan IP adresi düzeyinde engelliyse (desteklenen Anycast sağlayıcıları dışında) hiçbir DPI aracı bu engeli aşamaz, VPN gerekir. DevronDPI bu durumu tespit eder ve açıklar.
 - **"Bağlı" durumu her sitenin açılacağı anlamına gelmez;** ağınızda engelli görünen test sitelerine erişilebildiğini gösterir.
-- **Şifreli DNS (DoH) isteğe bağlıdır.** Windows Ayarları'ndan **Şifreli DNS (DoH)** açıldığında sistem DNS sorguları HTTPS üzerinden şifreli gider; kapalıyken seçtiğiniz DNS sunucusuna UDP olarak iletilir (yerel ağ adresleri DoH'tan otomatik muaf tutulur).
+- **Şifreli DNS (DoH) isteğe bağlıdır.** Windows ve Android Ayarları'ndan **Şifreli DNS (DoH)** açıldığında DNS sorguları HTTPS üzerinden şifreli gider; kapalıyken seçtiğiniz DNS sunucusuna UDP olarak iletilir (yerel ağ adresleri DoH'tan otomatik muaf tutulur).
 - **Şirket ve okul ağlarında** DNS yönlendirmesi nedeniyle yerel ağdaki iç alan adları çözülemeyebilir.
 - **QUIC engeli** nedeniyle UDP 443 portunu kullanan bazı VPN uygulamaları etkilenebilir.
 - **Android VPN yuvası:** Android aynı anda tek bir `VpnService` çalıştırmaya izin verdiğinden Android'de başka bir VPN uygulamasıyla eş zamanlı çalışamaz.

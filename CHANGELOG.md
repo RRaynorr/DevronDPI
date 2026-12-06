@@ -1,5 +1,23 @@
 # Changelog / Değişiklik Günlüğü
 
+## 1.4.2 — 2026-12-06
+
+### English
+**What's new**
+- **Selected only / Exclude selected app filtering (Windows & Android):** Protect either only chosen apps or all apps except selected ones (such as banking apps or games) under **Selected apps**.
+- **Site rules & network profiles management (Windows):** Added **Settings → Site rules & network profiles** to inspect, remove or reset saved per-site rules and remembered networks with human-readable adapter names.
+- **Stronger System Proxy Mode (Windows):** Reassembles multi-segment Post-Quantum (`ML-KEM`) TLS `ClientHello` handshakes and splits them across two RFC-valid TLS records.
+- **Android Encrypted DNS (DoH), update checks & LAN improvements:** Added built-in RFC 8484 **Encrypted DNS (DoH)** across the 6 built-in providers, in-app update checking against `version.json`, automatic DNS/DoH cache refresh when switching networks, and full RFC 1918 LAN exclusions (`192.168.0.0/16`, `10.0.0.0/8`, `172.16.0.0/12`) on Android 13+.
+- **UI fix (Windows):** Expanded the Settings sub-page title bar width so long sub-page titles display cleanly without clipping.
+
+### Türkçe
+**Yenilikler**
+- **Sadece seçilenler / Seçilenler hariç uygulama filtreleme (Windows ve Android):** **Seçili uygulamalar** ekranında yalnızca seçilen uygulamaları koruma veya seçilen uygulamalar (ör. bankacılık uygulamaları ya da oyunlar) hariç tümünü koruma seçeneği eklendi.
+- **Site kuralları ve ağ profilleri yönetimi (Windows):** Kayıtlı site kurallarını ve hatırlanan ağları okunaklı yerel adlarla görüntüleme, tekil silme ve toplu sıfırlama için **Ayarlar → Site kuralları ve ağ profilleri** ekranı eklendi.
+- **Güçlendirilen Sistem Proxy Modu (Windows):** Sürücüsüz modda çok segmentli Post-Quantum (`ML-KEM`) TLS `ClientHello` paketlerini birleştirme ve iki geçerli RFC TLS kaydına bölme desteği eklendi.
+- **Android Şifreli DNS (DoH), güncelleme kontrolü ve LAN iyileştirmeleri:** Yerleşik 6 sağlayıcıyla RFC 8484 **Şifreli DNS (DoH)**, `version.json` üzerinden uygulama içi güncelleme bildirimi, Wi-Fi/mobil veri geçişlerinde otomatik DNS/DoH önbellek temizliği ve Android 13+ üzerinde tüm RFC 1918 yerel ağ aralıklarının (`192.168.0.0/16`, `10.0.0.0/8`, `172.16.0.0/12`) hariç tutulması eklendi.
+- **Arayüz düzeltmesi (Windows):** Ayar alt sayfalarındaki üst başlık alanı genişletilerek uzun başlıkların kesilmesi giderildi.
+
 ## 1.4.1 — 2026-12-06
 
 ### English
