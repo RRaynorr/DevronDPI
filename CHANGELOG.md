@@ -1,5 +1,19 @@
 # Changelog / Değişiklik Günlüğü
 
+## 1.4.1 — 2026-12-06
+
+### English
+**Fixes & Performance**
+- **Windows startup & logon reliability:** Fixed the scheduled logon task passing `--autostart --minimized`, extended IPC attach wait on startup to prevent unexpected UAC prompts, kept auto-connect retrying when DHCP/internet comes online a few seconds after boot, reduced idle elevated host wait to 90 seconds, and fixed startup task creation for standard (non-admin) Windows accounts.
+- **System Proxy Mode async relay & shutdown safety:** Rewrote the local loopback proxy to use non-blocking async I/O (eliminating ThreadPool starvation and timer leaks under heavy browsing), added a 256-connection cap, and hooked `SessionEnding` + `ProcessExit` so Windows proxy settings are restored cleanly on shutdown.
+- **Encrypted DNS (DoH) & packet-loop speed:** Added an overall 4 s timeout budget, 15 s failed-endpoint cooldown, buffered HTTP response parsing and a 16 in-flight cap for DoH; enforced the 35 ms table refresh limit in `ProcessMatcher`, switched hot-path exemption/tracker lookups to O(1) `HashSet`, and prevented stdout pipe deadlocks in `schtasks`/`sc` helpers.
+
+### Türkçe
+**Düzeltmeler ve Performans**
+- **Windows açılış ve oturum güvenilirliği:** Başlangıç görevine `--autostart --minimized` argümanı eklendi, açılışta gereksiz UAC istemini önlemek için IPC bekleme süresi korundu, internet birkaç saniye geç geldiğinde otomatik bağlanmanın yeniden denemesi sağlandı, boşta bekleyen motor süreci 90 saniyeye indirildi ve standart (yönetici olmayan) hesaplarda görev SID'si düzeltildi.
+- **Sistem Proxy Modu asenkron aktarım ve kapanış güvenliği:** Yerel loopback proxy tamamen asenkron G/Ç yapısına geçirildi (yoğun bağlantıda ThreadPool tıkanması ve zamanlayıcı birikimi giderildi), 256 eşzamanlı bağlantı sınırı eklendi ve Windows kapanışında proxy ayarlarının temizlenmesi için `SessionEnding` + `ProcessExit` kancaları eklendi.
+- **Şifreli DNS (DoH) ve paket döngüsü hızı:** DoH için toplam 4 sn zaman aşımı bütçesi, 15 sn başarısız uç soğuma süresi, tamponlu HTTP yanıt okuma ve 16 eşzamanlı sorgu sınırı eklendi; `ProcessMatcher` 35 ms yenileme sınırı korundu, sıcak yoldaki muafiyet/izleyici kontrolleri O(1) `HashSet` yapısına geçirildi ve `schtasks`/`sc` çıktılarındaki pipe kilitlenme riski giderildi.
+
 ## 1.4 — 2026-11-28
 
 ### English
