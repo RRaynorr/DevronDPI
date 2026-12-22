@@ -22,6 +22,7 @@ After reviewing a report I will keep the details private until a fix is released
 
 ### Scope
 In scope:
+- Both platforms require a valid RSA-2048/SHA-256 signature on `version.json`. Missing, empty or invalid signatures cause rejection.
 - A normal-rights program gaining administrator rights through DevronDPI.
 - The elevated engine process accepting commands from another program.
 - A bypass of the update verification (SHA-256, GitHub address check) or `rules.json` RSA-2048 signature verification.
@@ -55,6 +56,7 @@ Bildirimi inceledikten sonra düzeltme yayınlanana kadar ayrıntıları gizli t
 
 ### Kapsam
 Şu durumlar güvenlik sorunu kapsamındadır:
+- Her iki platform da `version.json` için geçerli bir RSA-2048/SHA-256 imzası gerektirir. İmzasız, boş imzalı veya imzası geçersiz dosyalar reddedilir.
 - Normal kullanıcı yetkili bir programın DevronDPI aracılığıyla yönetici yetkisi kazanması.
 - Yönetici motor işleminin başka bir programdan komut kabul etmesi.
 - Güncelleme doğrulamasının (SHA-256 özeti, GitHub adres kontrolü) veya `rules.json` RSA-2048 imza doğrulamasının aşılabilmesi.

@@ -1,5 +1,29 @@
 # Changelog / Değişiklik Günlüğü
 
+## 1.5 — 2026-12-22
+
+### English
+**What's new**
+- **Redesigned interface (Windows & Android):** Refreshed Home, Settings, Logs, Connection X-Ray, Selected apps, Site rules, Exempt list, Backup, Shortcut and Info & Privacy with consistent dark and light themes, vector icons and DNS provider badges in their brand colors.
+- **Antivirus recovery (Windows):** When antivirus software or Microsoft Defender blocks the driver (errors 225/226), DevronDPI offers a one-click switch to driverless System Proxy Mode.
+- **Safer updates and builds:** Restricted HTTPS updates to the designated repository, added CDN redirect validation, and enforced pinned WinDivert SHA-256 hashes and driver signature verification during builds.
+- **Stability, accessibility and translations:** Fixed log search focus and text issues, improved logo rendering on high-resolution displays, and simplified wording across all five languages for greater consistency.
+- **RSA-2048 signed update manifests (Windows & Android):** `version.json` is now cryptographically signed with RSA-2048 and verified by both Windows and Android updaters before offering or applying an update.
+- **Automatic Watchdog recovery (Windows & Android):** If the Windows engine or Android local proxy stops unexpectedly while connected, DevronDPI automatically attempts recovery with exponential backoff (up to 3 retries) and resets cleanly on manual stop.
+- **Hardened Encrypted DNS (DoH) & IPv6 TCP:53:** Added optional **Strict DoH** (fail-closed) mode, rate-limited DoH fallback warnings, an increased 64 in-flight DoH limit, IPv6 TCP:53 DNS routing, and smart expiry/oldest eviction instead of full table clears.
+- **Android shutdown & proxy stability:** Moved blocking VPN teardown off the main thread to prevent ANRs, added proxy connection/pool protection and buffered HTTP header reads, synchronized `SignedRulesAndroid` with atomic file writes, and routed local LAN hostnames to system DNS instead of returning `NXDOMAIN`.
+
+### Türkçe
+**Yenilikler**
+- **Yenilenen arayüz (Windows ve Android):** Ana ekran, Ayarlar, Kayıtlar, Bağlantı Testi, Seçili uygulamalar, Site kuralları, Muafiyet listesi, Yedekleme, Kısayol ve Bilgi & Gizlilik ekranları tutarlı koyu ve açık temalar, vektör ikonlar ve marka renkleriyle hazırlanan DNS sağlayıcı rozetleriyle yenilendi.
+- **Antivirüs engeli sonrası kurtarma (Windows):** Antivirüs yazılımı veya Microsoft Defender sürücüyü engellediğinde (225/226 hata kodları), DevronDPI tek tıkla sürücüsüz Sistem Proxy Modu'na geçiş önerir.
+- **Güncelleme ve derleme güvenliği:** HTTPS güncellemeleri belirlenen depoyla sınırlandırıldı, CDN yönlendirme doğrulaması eklendi ve derleme sırasında WinDivert için sabit SHA-256 değerleri ile sürücü imzasının doğrulanması zorunlu hale getirildi.
+- **Kararlılık, erişilebilirlik ve dil iyileştirmeleri:** Kayıt aramasındaki odak ve metin sorunları düzeltildi, yüksek çözünürlüklü ekranlarda logo çizimi iyileştirildi ve beş dilde metinler sadeleştirilerek tutarlılık artırıldı.
+- **RSA-2048 imzalı güncelleme bildirimi (Windows ve Android):** `version.json` artık RSA-2048 ile dijital olarak imzalanır ve güncelleme sunulmadan veya uygulanmadan önce hem Windows hem Android tarafında doğrulanır.
+- **Otomatik Watchdog kurtarma (Windows ve Android):** Bağlantı açıkken Windows motoru veya Android yerel proxy beklenmedik şekilde durursa, DevronDPI üstel beklemeyle (en fazla 3 deneme) otomatik kurtarma uygular; manuel durdurmada kurtarma temiz biçimde sıfırlanır.
+- **Güçlendirilen Şifreli DNS (DoH) ve IPv6 TCP:53:** İsteğe bağlı **Katı DoH** (şifresiz DNS'e düşmeyi engelleme), hız sınırlı DoH düşüş uyarısı, 64 eşzamanlı DoH sorgu sınırı, IPv6 TCP:53 yönlendirme ve tam tablo temizliği yerine süresi dolan/en eski kayıt temizliği eklendi.
+- **Android kapanış ve proxy kararlılığı:** ANR hatalarını önlemek için bloklayıcı VPN kapatma işlemleri ana iş parçacığından arka plana taşındı, proxy bağlantı/havuz koruması ve tamponlu HTTP başlık okuma eklendi, `SignedRulesAndroid` eşzamanlı yazımlara karşı atomik hale getirildi ve yerel ağ alan adları `NXDOMAIN` yerine sistem DNS'ine yönlendirildi.
+
 ## 1.4.2 — 2026-12-06
 
 ### English
@@ -49,12 +73,12 @@
 
 ### Türkçe
 **Yenilikler**
-- **Uygulama içi Ayarlar, kayan alt sayfalar ve sadeleştirilmiş bildirim alanı menüsü:** Tüm ayarlar, Tercih Edilen DNS, Kısayol, Muafiyet Listesi, Seçili Uygulamalar, Yedekleme ve Bağlantı Röntgeni tek yüzeyli **Ayarlar** ekranına taşındı; bildirim alanı menüsü 5 satırla sadeleştirildi. Satır içi güncelleme kontrolü (`v1.4` rozetli) ve **Yenilikler** penceresi eklendi.
+- **Uygulama içi Ayarlar, kayan alt sayfalar ve sadeleştirilmiş bildirim alanı menüsü:** Tüm ayarlar, Tercih Edilen DNS, Kısayol, Muafiyet Listesi, Seçili Uygulamalar, Yedekleme ve Bağlantı Testi tek yüzeyli **Ayarlar** ekranına taşındı; bildirim alanı menüsü 5 satırla sadeleştirildi. Satır içi güncelleme kontrolü (`v1.4` rozetli) ve **Yenilikler** penceresi eklendi.
 - **Şifreli DNS (DoH) ve Cloudflare DNS:** Tercih Edilen DNS listesine **Cloudflare (1.1.1.1)** ve isteğe bağlı **Şifreli DNS (DoH)** anahtarı eklendi (doğrudan IP üzerinden RFC 8484 HTTPS, Keep-Alive havuzu, TTL önbelleği, otomatik sağlayıcı yedeklemesi ve yerel ağ/Captive Portal muafiyeti).
-- **Görsel Seçili Uygulamalar ve 8 sitelik Hızlı Test:** **Ayarlar → Seçili uygulamalar** ekranında açık uygulamaları simgeleri ve anlık aramayla seçebilir, Bağlantı Röntgeni içinde paralel 4 aşamalı **8 sitelik Hızlı Test** çalıştırıp raporu tek tıkla kopyalayabilirsiniz.
+- **Görsel Seçili Uygulamalar ve 8 sitelik Hızlı Test:** **Ayarlar → Seçili uygulamalar** ekranında açık uygulamaları simgeleri ve anlık aramayla seçebilir, Bağlantı Testi içinde paralel 4 aşamalı **8 sitelik Hızlı Test** çalıştırıp raporu tek tıkla kopyalayabilirsiniz.
 - **Sürücüsüz Sistem Proxy Modu (Windows ARM64 ve yönetici izinsiz PC'ler):** WinDivert sürücüsü ve yönetici izni gerektirmeyen isteğe bağlı Sistem Proxy Modu eklendi (Windows ARM64 cihazlarda otomatik etkinleşir).
 - **Yeni diller (RU, FA, ES) ve canlı sayaç:** Mevcut İngilizce ve Türkçenin yanına **Rusça (RU)**, **Farsça (FA, RTL)** ve **İspanyolca (ES)** eklendi (toplam 5 dil, varsayılan İngilizce); ana ekrana canlı engellenen izleyici sayacı ve görev çubuğu/bildirim alanına durum rozetli simgeler eklendi.
-- **Bağımsız Android sürümü (`DevronDPI.apk`, root'suz Android 10+):** Cihaz içi yerel `VpnService` + DPI proxy, 4G/5G IPv6 `AAAA` sızıntı engeli, görsel uygulama seçici, önbellekli Tercih Edilen DNS, İzleyici & reklam koruması, paralel 4 aşamalı Röntgen ve 8 sitelik toplu test, Hızlı Ayarlar kutucuğu, açılışta başlatma, 5 dil, Koyu/Açık Material 3 tema ve ortak RSA-2048 imzalı kurallarla imzalı Android sürümü yayınlandı.
+- **Bağımsız Android sürümü (`DevronDPI.apk`, root'suz Android 10+):** Cihaz içi yerel `VpnService` + DPI proxy, 4G/5G IPv6 `AAAA` sızıntı engeli, görsel uygulama seçici, önbellekli Tercih Edilen DNS, İzleyici & reklam koruması, paralel 4 aşamalı Bağlantı Testi ve 8 sitelik toplu test, Hızlı Ayarlar kutucuğu, açılışta başlatma, 5 dil, Koyu/Açık Material 3 tema ve ortak RSA-2048 imzalı kurallarla imzalı Android sürümü yayınlandı.
 
 **Düzeltmeler**
 - Windows 11 çift gölge kenarlığı, Koyu/Açık tema geçişindeki kare atlaması ve kart kenarı taşması, uyarı şeridinin bağlantı düğmesini örtmesi ve ayar değiştirirken yanlış kopma bildirimi/sayaç sıfırlanması giderildi.
@@ -73,7 +97,7 @@
 
 ### Türkçe
 **Yenilikler**
-- **4 aşamalı görsel Engel Röntgeni ve site bazlı kurallar:** **Bağlantıyı tanıla** penceresi artık `DNS → TCP → TLS SNI → 24 KB Akış` aşamalarını canlı sürelerle gösterir. Belirli bir site açılmadığında alternatifleri arka planda dener ve yalnızca tüm aşamalar başarıyla geçildiğinde **Çalışan Kuralı Uygula** veya **Muafiyet Listesine Ekle** seçeneğini sunar.
+- **4 aşamalı görsel Bağlantı Testi ve site bazlı kurallar:** **Bağlantıyı tanıla** penceresi artık `DNS → TCP → TLS SNI → 24 KB Akış` aşamalarını canlı sürelerle gösterir. Belirli bir site açılmadığında alternatifleri arka planda dener ve yalnızca tüm aşamalar başarıyla geçildiğinde **Çalışan Kuralı Uygula** veya **Muafiyet Listesine Ekle** seçeneğini sunar.
 - **Oyun ve anti-cheat muafiyeti + Özel muafiyet listesi:** Popüler oyun başlatıcıları ve anti-cheat servisleri (Riot/Vanguard, Steam, Battle.net, EasyAntiCheat, BattlEye, FACEIT, Epic, EA, Ubisoft, Rockstar) otomatik olarak doğrudan geçirilir. Bildirim alanı menüsündeki **Muafiyet listesi** ile banka veya kurumsal portallarınızı da ekleyebilirsiniz.
 - **İzleyici & reklam koruması (isteğe bağlı, 0 ms):** Bildirim alanı menüsünden açılabilen bu özellik, bilinen reklam, izleme ve telemetri alan adlarını HTTPS şifresini kırmadan ve sertifika kurmadan yerel olarak engeller; tarayıcıda DoH açıkken bile çalışır.
 - **Dijital imzalı kural güncellemeleri (`rules.json`):** GitHub üzerinden RSA-2048 imzasıyla doğrulanan hafif güncellemeler; yeni sürüm kurmaya gerek kalmadan muafiyet, izleyici ve site kurallarını güncel tutar, çevrim dışı durumda yerleşik kurallarla kesintisiz çalışır.
@@ -86,7 +110,7 @@
 **What's new**
 - **Anycast access bridge:** when well-known provider IPs such as `1.1.1.1`, `9.9.9.9`, `208.67.222.222`, `8.8.8.8` or `94.140.14.14` are directly blocked on your network, traffic is routed to a certificate-verified alternative Anycast IP of the same provider so both their sites and browser DoH keep working.
 - **Single-address diagnostics and stream check:** **Diagnose connection** in the notification area menu now lets you test any specific domain or IP address, and detects deep-DPI blocks that freeze data transfer right after TLS connection setup.
-- **Stronger packet engine:** added a multi-split + TCP MD5 fallback method, per-connection randomized fake `ClientHello` packets, Auto-TTL support for `TTL=255` network gear, verified `TCP 53` DNS fallback for large responses, and broader port coverage for Discord voice.
+- **Stronger packet engine:** improved connection handling and fallback, Auto-TTL support for `TTL=255` network gear, verified `TCP 53` DNS fallback for large responses, and broader port coverage for Discord voice.
 - **Global public & academic domain exemption:** government and university domains worldwide (`.gov`, `.edu`, `.mil`, `.int`, `.europa.eu`, `.gov.tr`, `.edu.tr`, `.gov.uk`, `.ac.uk`, `.gouv.fr`, `.gob.es`, etc.) are passed through without splitting packets.
 - **More complete logs and clearer UI copy:** **Copy logs** now includes the active method summary, live packet counters and recent lines from `devron-engine.log`; rewrote the Info & Privacy screen and notification texts in clearer language.
 - **LGPLv3 external driver override:** added support for placing a custom compatible 64-bit `WinDivert.dll` and `WinDivert64.sys` pair in the admin-protected `C:\Program Files\DevronDPI\WinDivert\` folder.
@@ -100,9 +124,9 @@
 
 ### Türkçe
 **Yenilikler**
-- **Anycast erişim köprüsü:** Ağınızda `1.1.1.1`, `9.9.9.9`, `208.67.222.222`, `8.8.8.8` veya `94.140.14.14` gibi bilinen sağlayıcı IP adresleri doğrudan engelliyse bağlantı, aynı sağlayıcıya ait sertifika doğrulamalı alternatif Anycast IP adresine yönlendirilir. Böylece hem bu siteler hem de tarayıcı içi şifreli DNS (DoH) çalışmaya devam eder.
+- **Anycast yedeği:** Ağınızda `1.1.1.1`, `9.9.9.9`, `208.67.222.222`, `8.8.8.8` veya `94.140.14.14` gibi bilinen sağlayıcı IP adresleri doğrudan engelliyse bağlantı, aynı sağlayıcıya ait sertifika doğrulamalı alternatif Anycast IP adresine yönlendirilir. Böylece hem bu siteler hem de tarayıcı içi şifreli DNS (DoH) çalışmaya devam eder.
 - **Özel adres tanılama ve akış kontrolü:** Bildirim alanı menüsündeki **Bağlantıyı tanıla** penceresinden artık istediğiniz bir alan adını veya IP adresini tek başına test edebilirsiniz. Tanılama, TLS bağlantısı kurulduktan hemen sonra veri akışını donduran derin DPI engellerini de tespit eder.
-- **Güçlendirilmiş paket motoru:** Çoklu TLS bölme ve TCP MD5 kullanan yeni yedek yöntem, her bağlantıda rastgele üretilen sahte `ClientHello` paketleri, `TTL=255` ağ donanımları için Auto-TTL desteği, büyük yanıtlar için doğrulanan `TCP 53` DNS yedeği ve tüm Discord ses portlarını kapsayan genişletilmiş ses düzeltmesi eklendi.
+- **Güçlendirilmiş paket motoru:** Bağlantı işleme ve yedek yöntem iyileştirmeleri, `TTL=255` ağ donanımları için Auto-TTL desteği, büyük yanıtlar için doğrulanan `TCP 53` DNS yedeği ve tüm Discord ses portlarını kapsayan genişletilmiş ses düzeltmesi eklendi.
 - **Küresel kamu ve akademik alan adı muafiyeti:** `.gov`, `.edu`, `.mil`, `.int`, `.europa.eu` ve ülke bazlı kamu/üniversite uzantılarının (`.gov.tr`, `.edu.tr`, `.gov.uk`, `.ac.uk`, `.gouv.fr`, `.gob.es` vb.) paketleri bölünmeden doğrudan geçirilir.
 - **Daha eksiksiz kayıtlar ve sadeleştirilen arayüz metinleri:** **Kayıtları kopyala** çıktısına etkin yöntem özeti, canlı paket sayaçları ve varsa `devron-engine.log` dosyasının son satırları eklendi; Bilgi ve Gizlilik ekranı ile bildirim metinleri yeniden düzenlendi.
 - **LGPLv3 harici sürücü desteği:** Kendi uyumlu 64-bit `WinDivert.dll` ve `WinDivert64.sys` sürücüsünü kullanmak isteyenler için yönetici korumalı `C:\Program Files\DevronDPI\WinDivert\` klasörü desteği eklendi.

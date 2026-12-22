@@ -4,7 +4,7 @@
 
 🇬🇧 **English** &nbsp;|&nbsp; 🇹🇷 [Türkçe](README.tr.md) &nbsp;·&nbsp; 💻 [Windows](#windows-devrondpiexe) &nbsp;|&nbsp; 📱 [Android](#android-devrondpiapk)
 
-[![Windows](https://img.shields.io/badge/WINDOWS-10%2F11%20x64%20%26%20ARM64-0078D6?style=for-the-badge&logo=windows11&logoColor=white)](../../releases/latest) [![Android](https://img.shields.io/badge/ANDROID-10%2B%20Rootless-3DDC84?style=for-the-badge&logo=android&logoColor=black)](../../releases/latest) [![Release](https://img.shields.io/github/v/release/RRaynorr/DevronDPI?style=for-the-badge&logo=github&label=RELEASE&color=10B981)](../../releases/latest) [![Downloads](https://img.shields.io/github/downloads/RRaynorr/DevronDPI/total?style=for-the-badge&label=DOWNLOADS&color=E11D48)](../../releases) [![VirusTotal PC v1.4.2](https://img.shields.io/badge/VirusTotal_PC_v1.4.2-2%2F69-yellow?style=for-the-badge&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/55a065053d25fe9986214ed65bce286ac7c232906e170ace699e88a59ca1c159) [![VirusTotal Android v1.4.2](https://img.shields.io/badge/VirusTotal_Android_v1.4.2-0%2F67-10B981?style=for-the-badge&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/4c42c1d205f567b6430f5276d21f8ec6bd0b7d1f1bfb6ca240b144c7d7df0ff8)
+[![Windows](https://img.shields.io/badge/WINDOWS-10%2F11%20x64%20%26%20ARM64-0078D6?style=for-the-badge&logo=windows11&logoColor=white)](../../releases/latest) [![Android](https://img.shields.io/badge/ANDROID-10%2B%20Rootless-3DDC84?style=for-the-badge&logo=android&logoColor=black)](../../releases/latest) [![Release](https://img.shields.io/github/v/release/RRaynorr/DevronDPI?style=for-the-badge&logo=github&label=RELEASE&color=10B981)](../../releases/latest) [![Downloads](https://img.shields.io/github/downloads/RRaynorr/DevronDPI/total?style=for-the-badge&label=DOWNLOADS&color=E11D48)](../../releases)
 
 **[⬇ Download the latest release (Windows `.exe` & Android `.apk`)](../../releases/latest)**
 
@@ -26,7 +26,7 @@ Nothing to install — run `DevronDPI.exe` and press **CONNECT**. Works on **Win
 - **Not a VPN.** Traffic goes straight to its destination, so ping and speed stay the same.
 - **"Connected" means connected.** Only turns green after verifying a working encrypted connection with blocked test sites.
 - **In-app Settings & streamlined tray menu.** Manage every option cleanly inside the window's **Settings** screen with sliding sub-pages, leaving a compact 5-item notification area menu.
-- **Encrypted DNS (DoH) & Preferred DNS.** Choose **Auto, Yandex, OpenDNS, AdGuard, Quad9 or Cloudflare**, and toggle **Encrypted DNS (DoH)** to tunnel system DNS over HTTPS with automatic failover and LAN/Captive Portal exemption.
+- **Encrypted DNS (DoH) & Preferred DNS.** Choose **Auto, Yandex, OpenDNS, AdGuard, Quad9 or Cloudflare**, and toggle **Encrypted DNS (DoH)** to tunnel system DNS over HTTPS with automatic failover, optional Strict DoH (fail-closed) mode, IPv6 TCP:53 support and LAN/Captive Portal exemption.
 - **Anycast access bridge.** Routes directly blocked provider IPs (`1.1.1.1`, `9.9.9.9`, etc.) to a certificate-verified alternative Anycast IP of the same provider.
 - **Driverless System Proxy Mode (ARM64 & non-admin PCs).** Run locally via loopback proxy without the WinDivert driver or admin rights (auto-enabled on Windows ARM64).
 - **Visual Selected Apps picker (Include / Exclude).** Pick running apps with icons and live search under **Settings → Selected apps** to protect only chosen apps, exclude selected apps (e.g. banking apps or games), or clear to protect the entire system.
@@ -34,8 +34,8 @@ Nothing to install — run `DevronDPI.exe` and press **CONNECT**. Works on **Win
 - **4-stage Connection X-Ray & 8-site Quick Test.** Live timings for `1. DNS → 2. TCP → 3. TLS SNI → 4. 24 KB Flow`, parallel **8-site Quick Test**, and verified **Apply Working Rule** / **Add to Exempt List** actions.
 - **Game, anti-cheat, public & custom exemptions.** Passes `.gov`, `.edu` and gaming/anti-cheat backends (`Riot/Vanguard`, `Steam`, `Battle.net`, `EasyAntiCheat`, `BattlEye`) untouched; add your own domains under **Settings → Exempt sites**.
 - **Tracker & ad shield (optional, 0 ms).** Blocks known ad, tracker and telemetry domains locally without decrypting HTTPS or installing certificates, with a live blocked counter on Home.
-- **Discord voice & automatic recovery.** Helps prevent "RTC Connecting" stalls, and automatically re-verifies protection after Wi-Fi changes, sleep or lock screen.
-- **5 languages, live theme sync & portable USB mode.** English (default), Turkish, Russian, Persian (RTL) and Spanish, live Windows Dark/Light sync, one-click settings backup/restore, `portable.flag` USB mode, and RSA-2048 signed rule updates (`rules.json`).
+- **Discord voice & automatic Watchdog recovery.** Helps prevent "RTC Connecting" stalls, automatically recovers from unexpected engine drops with exponential backoff, and re-verifies protection after Wi-Fi changes, sleep or lock screen.
+- **5 languages, live theme sync & signed updates.** English (default), Turkish, Russian, Persian (RTL) and Spanish, live Windows Dark/Light sync, one-click settings backup/restore, `portable.flag` USB mode, and RSA-2048 signed rules (`rules.json`) & update manifests (`version.json`).
 
 <details>
 <summary><b>Windows usage, notification area menu and admin rights</b></summary>
@@ -53,7 +53,7 @@ Nothing to install — run `DevronDPI.exe` and press **CONNECT**. Works on **Win
 
 ## Android (`DevronDPI.apk`)
 
-Standalone **rootless** Material 3 app for **Android 10+** (`3.5 MB` signed APK · **0/67** on VirusTotal). Uses Android's local on-device `VpnService` — **not an external VPN**, no remote server, no speed or ping loss.
+Standalone **rootless** Material 3 app for **Android 10+** (`3.57 MB` signed APK). Uses Android's local on-device `VpnService` — **not an external VPN**, no remote server, no speed or ping loss.
 
 | Dark Mode (Connected) | Light Mode (Connected) |
 |:---:|:---:|
@@ -67,7 +67,7 @@ Standalone **rootless** Material 3 app for **Android 10+** (`3.5 MB` signed APK 
 - **Tracker & ad shield.** Toggle local 0-ms ad/tracker blocking with live protected-flow and blocked counters.
 - **4-stage Connection X-Ray & parallel 8-site test.** Tap the pulse icon in the top bar to probe any domain or run a parallel 8-site benchmark with one-click copy.
 - **Quick Settings tile & auto-start on boot.** Toggle DevronDPI directly from Android's notification shade or start automatically when your phone boots.
-- **5 languages, Dark/Light/System theme, update checks & signed rules.** English, Turkish, Russian, Persian (RTL) and Spanish, Material 3 themes, live logs viewer, in-app update notifications and shared RSA-2048 signed `rules.json` updates.
+- **5 languages, Dark/Light/System theme, Watchdog & signed updates.** English, Turkish, Russian, Persian (RTL) and Spanish, Material 3 themes, live logs viewer, automatic proxy Watchdog recovery, local LAN DNS resolution, RSA-2048 signed `version.json` update checks and shared signed `rules.json` updates.
 
 ### Android installation
 
@@ -94,10 +94,26 @@ Standalone **rootless** Material 3 app for **Android 10+** (`3.5 MB` signed APK 
 
 ## Security
 
-- **Updates** come from GitHub, are never installed without your approval and are rejected if the SHA-256 hash doesn't match. See [CHANGELOG.md](CHANGELOG.md) for changes.
+- **Updates** come from GitHub and require your approval before installation. Windows verifies the downloaded file against the signed SHA-256 digest. Android checks the digest format and opens the download in your browser. Android verifies the package signature during installation. See [CHANGELOG.md](CHANGELOG.md) for changes.
 - **Signed rule updates (`rules.json`)** are verified against an embedded RSA-2048 public key on both Windows and Android. Unsigned, tampered, or out-of-range bundles are rejected; no code or commands can be executed.
 - **The Windows exe isn't code-signed yet,** so you may see a Windows SmartScreen or "Unknown publisher" warning. Only download it from the [releases](../../releases) page and compare the SHA-256 hash with the release notes.
-- **Antivirus warnings** such as `RiskTool.WinDivert` are false positives caused by the packet-capture driver (WinDivert). WinDivert is a Microsoft-signed driver, also used by GoodbyeDPI. Add the exe to your exclusions if needed.
+- **WinDivert on Windows.** DevronDPI extracts the embedded driver files to `%ProgramFiles%\DevronDPI\WinDivert-<tag>`, which inherits Windows permissions from Program Files. The separate `WinDivert` folder is reserved for administrator-provided replacements.
+- **Conflicting DPI services.** DevronDPI only reports conflicts. Click the warning for details. To resolve a conflict, stop the listed services in Windows Services (`services.msc`) and use the corresponding applications’ uninstallers to remove them.
+- **Antivirus false positives.** Because the Windows executable is unsigned and bundles the Microsoft-signed `WinDivert` network packet driver (also used by GoodbyeDPI), some antivirus engines and online scanners may flag it as if it were malware with generic heuristic or `RiskTool` labels (such as `RiskTool.WinDivert`, `Trojan`/`Agent`, `MalwareX-gen`, or `Wacatac`). These are false positives — DevronDPI is not malware and does not collect or exfiltrate data. If an antivirus blocks the driver, you can switch to **System Proxy Mode** in Settings.
+
+### Kaspersky review of an earlier Windows v1.5 build
+
+This review covers only the earlier executable with SHA-256 starting with A521975E. It does not cover later builds.
+
+[![Kaspersky OpenTIP](https://img.shields.io/badge/Kaspersky-Analyst_Reviewed-009982?style=flat-square)](https://opentip.kaspersky.com/A521975E67D7DCF6469165184648E8F868CD21771F52A593DEF1B8850EE35880/?tab=upload)
+
+Following a submission for review, Kaspersky malware analyst Anastasiya Makarova confirmed in writing that the submitted software is legitimate and is not identified as malicious.
+
+Kaspersky considers the classification `not-a-virus:HEUR:RiskTool.Multi.WinDivert.gen` correct, so the RiskTool warning may still appear due to WinDivert's network packet handling capabilities.
+
+The reviewed Windows v1.5 executable has SHA-256 `a521975e67d7dcf6469165184648e8f868cd21771f52a593def1b8850ee35880`.
+
+[View the file in Kaspersky OpenTIP](https://opentip.kaspersky.com/A521975E67D7DCF6469165184648E8F868CD21771F52A593DEF1B8850EE35880/?tab=upload)
 
 To report a vulnerability, see [SECURITY.md](SECURITY.md).
 
@@ -140,7 +156,7 @@ When **Preferred DNS** is set to **Auto** and **Encrypted DNS (DoH)** is turned 
 <details>
 <summary><b>How do I uninstall it?</b></summary>
 
-On Windows: first turn off **Run at startup** in Settings (removes the scheduled task and the `Program Files` copy), then delete `DevronDPI.exe`. Optionally delete `%AppData%\DevronDPI` and `C:\ProgramData\DevronDPI`. On Android: uninstall the app normally from Android Settings.
+On Windows, turn off **Run at startup** in Settings to remove the scheduled tasks and the protected executable. Exit DevronDPI and delete `DevronDPI.exe`. You can also delete `%AppData%\DevronDPI` and any remaining `%ProgramFiles%\DevronDPI\WinDivert-<tag>` driver folders. On Android, uninstall the app from Android Settings.
 </details>
 
 ## Reporting issues

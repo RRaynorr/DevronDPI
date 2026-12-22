@@ -4,7 +4,7 @@
 
 🇬🇧 [English](README.md) &nbsp;|&nbsp; 🇹🇷 **Türkçe** &nbsp;·&nbsp; 💻 [Windows](#windows-devrondpiexe) &nbsp;|&nbsp; 📱 [Android](#android-devrondpiapk)
 
-[![Windows](https://img.shields.io/badge/WINDOWS-10%2F11%20x64%20%26%20ARM64-0078D6?style=for-the-badge&logo=windows11&logoColor=white)](../../releases/latest) [![Android](https://img.shields.io/badge/ANDROID-10%2B%20Root'suz-3DDC84?style=for-the-badge&logo=android&logoColor=black)](../../releases/latest) [![Sürüm](https://img.shields.io/github/v/release/RRaynorr/DevronDPI?style=for-the-badge&logo=github&label=S%C3%9CR%C3%9CM&color=10B981)](../../releases/latest) [![İndirme](https://img.shields.io/github/downloads/RRaynorr/DevronDPI/total?style=for-the-badge&label=%C4%B0ND%C4%B0RME&color=E11D48)](../../releases) [![VirusTotal PC v1.4.2](https://img.shields.io/badge/VirusTotal_PC_v1.4.2-2%2F69-yellow?style=for-the-badge&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/55a065053d25fe9986214ed65bce286ac7c232906e170ace699e88a59ca1c159) [![VirusTotal Android v1.4.2](https://img.shields.io/badge/VirusTotal_Android_v1.4.2-0%2F67-10B981?style=for-the-badge&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/4c42c1d205f567b6430f5276d21f8ec6bd0b7d1f1bfb6ca240b144c7d7df0ff8)
+[![Windows](https://img.shields.io/badge/WINDOWS-10%2F11%20x64%20%26%20ARM64-0078D6?style=for-the-badge&logo=windows11&logoColor=white)](../../releases/latest) [![Android](https://img.shields.io/badge/ANDROID-10%2B%20Root'suz-3DDC84?style=for-the-badge&logo=android&logoColor=black)](../../releases/latest) [![Sürüm](https://img.shields.io/github/v/release/RRaynorr/DevronDPI?style=for-the-badge&logo=github&label=S%C3%9CR%C3%9CM&color=10B981)](../../releases/latest) [![İndirme](https://img.shields.io/github/downloads/RRaynorr/DevronDPI/total?style=for-the-badge&label=%C4%B0ND%C4%B0RME&color=E11D48)](../../releases)
 
 **[⬇ Son sürümü indir (Windows `.exe` ve Android `.apk`)](../../releases/latest)**
 
@@ -26,16 +26,16 @@ Kurulum gerektirmez — `DevronDPI.exe` dosyasını çalıştırın ve **BAĞLAN
 - **VPN değildir.** Trafik başka bir sunucudan geçmez; gecikme süresi (ping) ve hız değişmez.
 - **"Bağlı" gerçekten bağlı demektir.** Engelli test siteleriyle güvenli bağlantı doğrulanmadan yeşil yanmaz.
 - **Uygulama içi Ayarlar ve sadeleştirilmiş bildirim alanı menüsü.** Tüm tercihler ana penceredeki **Ayarlar** ekranı ve kayan alt sayfalarda toplanır; bildirim alanı menüsü 5 temel eylemle sadeleşir.
-- **Şifreli DNS (DoH) ve Tercih Edilen DNS.** **Otomatik, Yandex, OpenDNS, AdGuard, Quad9 veya Cloudflare** seçebilir, isteğe bağlı **Şifreli DNS (DoH)** ile sistem DNS sorgularını HTTPS üzerinden şifreli iletebilirsiniz (otomatik yedekleme ve yerel ağ/Captive Portal muafiyetiyle).
-- **Anycast erişim köprüsü.** Doğrudan engelli sağlayıcı IP adreslerini (`1.1.1.1`, `9.9.9.9` vb.) aynı sağlayıcıya ait sertifika doğrulamalı alternatif Anycast IP adresine yönlendirir.
+- **Şifreli DNS (DoH) ve Tercih Edilen DNS.** **Otomatik, Yandex, OpenDNS, AdGuard, Quad9 veya Cloudflare** seçebilir, isteğe bağlı **Şifreli DNS (DoH)** ve Katı DoH (fail-closed) kipiyle sistem DNS sorgularını HTTPS üzerinden şifreli iletebilirsiniz (otomatik yedekleme, IPv6 TCP:53 desteği ve yerel ağ/Captive Portal muafiyetiyle).
+- **Anycast yedeği.** Doğrudan engelli sağlayıcı IP adreslerini (`1.1.1.1`, `9.9.9.9` vb.) aynı sağlayıcıya ait sertifika doğrulamalı alternatif Anycast IP adresine yönlendirir.
 - **Sürücüsüz Sistem Proxy Modu (ARM64 ve yönetici izinsiz PC'ler).** WinDivert sürücüsü ve yönetici izni gerekmeden yerel loopback proxy üzerinden çalışır (Windows ARM64 cihazlarda otomatik etkinleşir).
 - **Görsel Seçili Uygulamalar (Sadece seçilenler / Seçilenler hariç).** **Ayarlar → Seçili uygulamalar** ekranında açık programları simgeleri ve anlık aramayla işaretleyip yalnızca seçilenleri koruyabilir, seçilenleri (ör. bankacılık veya oyun uygulamaları) hariç tutabilir ya da listeyi temizleyerek tüm sistemi koruyabilirsiniz.
 - **Site kuralları ve ağ profilleri.** **Ayarlar → Site kuralları ve ağ profilleri** ekranında kayıtlı site kurallarını ve hatırlanan ağları okunaklı adlarla görüp tek tek silebilir veya sıfırlayabilirsiniz.
-- **4 aşamalı Engel Röntgeni ve 8 sitelik Hızlı Test.** `1. DNS → 2. TCP → 3. TLS SNI → 4. 24 KB Akış` canlı süreleri, paralel **8 sitelik Hızlı Test** ve doğrulanan **Çalışan Kuralı Uygula** / **Muafiyet Listesine Ekle** aksiyonları.
+- **4 aşamalı Bağlantı Testi ve 8 sitelik Hızlı Test.** `1. DNS → 2. TCP → 3. TLS SNI → 4. 24 KB Akış` canlı süreleri, paralel **8 sitelik Hızlı Test** ve doğrulanan **Çalışan Kuralı Uygula** / **Muafiyet Listesine Ekle** aksiyonları.
 - **Oyun, anti-cheat, kamu ve özel muafiyet listesi.** `.gov`, `.edu` ve oyun/anti-cheat servislerini (`Riot/Vanguard`, `Steam`, `Battle.net`, `EasyAntiCheat`, `BattlEye`) otomatik doğrudan geçirir; **Ayarlar → Muafiyet listesi** üzerinden kendi alan adlarınızı ekleyebilirsiniz.
 - **İzleyici & reklam koruması (isteğe bağlı, 0 ms).** Bilinen reklam, izleme ve telemetri alan adlarını HTTPS şifresini kırmadan ve sertifika kurmadan yerel olarak engeller; ana ekranda canlı sayaç gösterir.
-- **Discord sesli sohbet ve otomatik toparlanma.** "RTC Bağlanıyor" takılmasını önlemeye yardımcı olur; Wi-Fi değişimi, uyku ve kilit ekranı dönüşünde bağlantıyı otomatik doğrular.
-- **5 dil, canlı tema takibi ve taşınabilir USB kipi.** İngilizce (varsayılan), Türkçe, Rusça, Farsça (RTL) ve İspanyolca desteği, canlı Windows Koyu/Açık tema takibi, tek tıkla ayar yedekleme/geri yükleme, `portable.flag` USB kipi ve RSA-2048 imzalı kural güncellemeleri (`rules.json`).
+- **Discord sesli sohbet ve otomatik Watchdog kurtarma.** "RTC Bağlanıyor" takılmasını önlemeye yardımcı olur, beklenmedik motor kopmalarında üstel beklemeyle otomatik kurtarma uygular ve Wi-Fi değişimi, uyku veya kilit ekranı dönüşünde bağlantıyı otomatik doğrular.
+- **5 dil, canlı tema takibi ve imzalı güncellemeler.** İngilizce (varsayılan), Türkçe, Rusça, Farsça (RTL) ve İspanyolca desteği, canlı Windows Koyu/Açık tema takibi, tek tıkla ayar yedekleme/geri yükleme, `portable.flag` USB kipi ve RSA-2048 imzalı kural (`rules.json`) ile güncelleme bildirimi (`version.json`) doğrulaması.
 
 <details>
 <summary><b>Windows kullanımı, bildirim alanı menüsü ve yönetici izni</b></summary>
@@ -53,7 +53,7 @@ Kurulum gerektirmez — `DevronDPI.exe` dosyasını çalıştırın ve **BAĞLAN
 
 ## Android (`DevronDPI.apk`)
 
-**Android 10+** cihazlar için bağımsız, **root gerektirmeyen** Material 3 uygulaması (`3.5 MB` imzalı APK · VirusTotal **0/67**). Android'in yerel cihaz içi `VpnService` arayüzünü kullanır — **harici VPN değildir**, uzak sunucuya bağlanmaz, hız ve ping kaybı yaşatmaz.
+**Android 10+** cihazlar için bağımsız, **root gerektirmeyen** Material 3 uygulaması (`3.57 MB` imzalı APK). Android'in yerel cihaz içi `VpnService` arayüzünü kullanır — **harici VPN değildir**, uzak sunucuya bağlanmaz, hız ve ping kaybı yaşatmaz.
 
 | Koyu Tema (Bağlı) | Açık Tema (Bağlı) |
 |:---:|:---:|
@@ -65,9 +65,9 @@ Kurulum gerektirmez — `DevronDPI.exe` dosyasını çalıştırın ve **BAĞLAN
 - **Uygulama bazlı koruma (Sadece seçilenler / Seçilenler hariç).** Simgeleri ve arama kutusuyla yalnızca seçilen uygulamaları koruyabilir, seçilenleri hariç tutabilir veya tüm uygulamaları koruyabilirsiniz.
 - **Şifreli DNS (DoH) ve Tercih Edilen DNS.** **Otomatik, Yandex, OpenDNS, AdGuard, Quad9 veya Cloudflare** seçin; isteğe bağlı RFC 8484 **Şifreli DNS (DoH)**, standart dışı port yedeği, anlık yerel önbellek ve ağ değişiminde otomatik önbellek yenilemeyle kullanın.
 - **İzleyici & reklam koruması.** Tek anahtarla 0 ms yerel reklam/izleyici engeli ve ana ekranda canlı korunan/engellenen sayaçları.
-- **4 aşamalı Bağlantı Röntgeni ve paralel 8 sitelik test.** Üst çubuktaki nabız simgesinden istediğiniz siteyi test edin veya paralel 8 sitelik toplu test çalıştırıp raporu tek dokunuşla kopyalayın.
+- **4 aşamalı Bağlantı Testi ve paralel 8 sitelik test.** Üst çubuktaki nabız simgesinden istediğiniz siteyi test edin veya paralel 8 sitelik toplu test çalıştırıp raporu tek dokunuşla kopyalayın.
 - **Hızlı Ayarlar kutucuğu ve açılışta başlatma.** Bildirim panelinden tek dokunuşla açıp kapatın veya telefon açıldığında otomatik başlatın.
-- **5 dil, Koyu/Açık/Sistem teması, güncelleme bildirimi ve imzalı kurallar.** İngilizce, Türkçe, Rusça, Farsça (RTL) ve İspanyolca, Material 3 temalar, canlı kayıt ekranı, uygulama içi güncelleme kontrolü ve ortak RSA-2048 imzalı `rules.json` güncellemeleri.
+- **5 dil, Koyu/Açık/Sistem teması, Watchdog ve imzalı güncellemeler.** İngilizce, Türkçe, Rusça, Farsça (RTL) ve İspanyolca, Material 3 temalar, canlı kayıt ekranı, otomatik proxy Watchdog kurtarma, yerel ağ DNS çözümü, RSA-2048 imzalı `version.json` güncelleme doğrulaması ve ortak imzalı `rules.json` güncellemeleri.
 
 ### Android kurulumu
 
@@ -94,10 +94,26 @@ Kurulum gerektirmez — `DevronDPI.exe` dosyasını çalıştırın ve **BAĞLAN
 
 ## Güvenlik
 
-- **Güncellemeler** GitHub üzerinden alınır, onayınız olmadan kurulmaz ve SHA-256 özeti eşleşmezse reddedilir. Sürüm geçmişi için [CHANGELOG.md](CHANGELOG.md) dosyasına bakabilirsiniz.
+- **Güncellemeler** GitHub üzerinden alınır ve onayınız olmadan kurulmaz. Windows'ta SHA-256 özeti eşleşmezse güncelleme reddedilir. Android uygulaması SHA-256 özetinin biçimini kontrol edip indirme bağlantısını tarayıcıda açar. Kurulum sırasında paket imzasını Android doğrular. Sürüm geçmişi için [CHANGELOG.md](CHANGELOG.md) dosyasına bakabilirsiniz.
 - **İmzalı kural güncellemeleri (`rules.json`)** hem Windows hem Android'de gömülü RSA-2048 açık anahtarıyla doğrulanır; imzasız, kurcalanmış veya sınır dışı hiçbir kural kabul edilmez ve kod/komut çalıştırılamaz.
 - **Windows uygulaması henüz dijital imzalı değildir.** Bu nedenle Windows SmartScreen ya da "Yayıncı bilinmiyor" uyarısı görünebilir. Uygulamayı yalnızca [sürümler](../../releases) sayfasından indirin ve SHA-256 özetini sürüm notlarıyla karşılaştırın.
-- **Antivirüs uyarıları** (`RiskTool.WinDivert` vb.), paket yakalama sürücüsünden (WinDivert) kaynaklanan yanlış alarmlardır. WinDivert, GoodbyeDPI uygulamasının da kullandığı Microsoft imzalı resmî bir sürücüdür. Gerekirse `DevronDPI.exe` dosyasını antivirüs istisnalarına ekleyebilirsiniz.
+- **Windows’ta WinDivert.** DevronDPI gömülü sürücü dosyalarını `%ProgramFiles%\DevronDPI\WinDivert-<tag>` klasörüne çıkarır. Bu klasör Program Files izinlerini devralır. Ayrı `WinDivert` klasörü, yöneticinin sağladığı alternatif dosyalara ayrılmıştır.
+- **Çakışan DPI servisleri.** DevronDPI yalnızca uyarı gösterir. Ayrıntılar için uyarıya tıklayın. Çakışmayı gidermek için listelenen servisleri Windows Hizmetler (`services.msc`) üzerinden durdurun ve ilgili uygulamaları kendi kaldırıcılarıyla kaldırın.
+- **Antivirüs yanlış alarmları (false positive).** Windows uygulaması henüz dijital kod imzası taşımadığı ve GoodbyeDPI'ın da kullandığı Microsoft imzalı `WinDivert` ağ sürücüsünü içerdiği için bazı antivirüs programları veya çevrimiçi tarayıcılar dosyayı virüs varmış gibi (`RiskTool.WinDivert`, `Trojan`/`Agent`, `MalwareX-gen`, `Wacatac` vb.) genel sezgisel uyarılarla işaretleyebilir. Bunlar yanlış pozitif uyarılardır; DevronDPI zararlı yazılım değildir ve veri toplamaz ya da dışarı sızdırmaz. Antivirüs sürücüyü engellerse Ayarlar üzerinden **Sistem Proxy Modu**'nu kullanabilirsiniz.
+
+### Önceki Windows v1.5 derlemesinin Kaspersky incelemesi
+
+Bu inceleme yalnızca SHA-256 özeti A521975E ile başlayan eski EXE dosyasını kapsar. Sonraki derlemeler için geçerli değildir.
+
+[![Kaspersky OpenTIP](https://img.shields.io/badge/Kaspersky-Analist_%C4%B0ncelemesi-009982?style=flat-square)](https://opentip.kaspersky.com/A521975E67D7DCF6469165184648E8F868CD21771F52A593DEF1B8850EE35880/?tab=upload)
+
+İnceleme başvurumuzun ardından Kaspersky zararlı yazılım analisti Anastasiya Makarova, incelemeye gönderilen yazılımın meşru olduğunu ve zararlı yazılım olarak tanımlanmadığını yazılı olarak teyit etti.
+
+Kaspersky, `not-a-virus:HEUR:RiskTool.Multi.WinDivert.gen` sınıflandırmasını doğru kabul ettiğinden WinDivert'in ağ paketlerini işleme yetenekleri nedeniyle RiskTool uyarısı görünmeye devam edebilir.
+
+İncelenen Windows v1.5 çalıştırılabilir dosyasının SHA-256 özeti `a521975e67d7dcf6469165184648e8f868cd21771f52a593def1b8850ee35880` değerindedir.
+
+[Dosyayı Kaspersky OpenTIP üzerinde görüntüleyin](https://opentip.kaspersky.com/A521975E67D7DCF6469165184648E8F868CD21771F52A593DEF1B8850EE35880/?tab=upload)
 
 Güvenlik açığı bildirmek için [SECURITY.md](SECURITY.md) dosyasını inceleyin.
 
@@ -108,8 +124,8 @@ DPI sistemleri bağlandığınız siteyi genellikle TLS `ClientHello` paketindek
 
 - **SNI bölme:** `ClientHello` paketi ayrı parçalara bölünür; böylece DPI sistemi alan adını tek parça hâlinde göremez.
 - **Otomatik TTL ve akıllı koruma:** Windows sürücülü modda sunucunun `SYN-ACK` yanıtından ölçülen ağ mesafesine göre iletim parametreleri otomatik ayarlanır.
-- **DNS yönlendirme ve Şifreli DNS (DoH):** UDP 53 sorguları standart dışı portlu temiz DNS sunucularına (Yandex :1253, OpenDNS :5353, AdGuard :5353) iletilir veya Windows'ta **Şifreli DNS (DoH)** açıkken HTTPS üzerinden şifrelenir.
-- **Anycast köprüsü:** `1.1.1.1`, `9.9.9.9`, `208.67.222.222`, `8.8.8.8` veya `94.140.14.14` doğrudan engelliyse bağlantı, işletim sisteminin sertifika deposuyla doğrulanan alternatif Anycast IP adresine yönlendirilir.
+- **DNS yönlendirme ve Şifreli DNS (DoH):** UDP 53 sorguları standart dışı portlu temiz DNS sunucularına (Yandex :1253, OpenDNS :5353, AdGuard :5353) iletilir veya Windows ve Android'de **Şifreli DNS (DoH)** açıkken HTTPS üzerinden şifrelenir.
+- **Anycast yedeği:** `1.1.1.1`, `9.9.9.9`, `208.67.222.222`, `8.8.8.8` veya `94.140.14.14` doğrudan engelliyse bağlantı, işletim sisteminin sertifika deposuyla doğrulanan alternatif Anycast IP adresine yönlendirilir.
 - **QUIC engeli:** Giden UDP 443 paketleri düşürülür; böylece tarayıcılar ve Discord HTTP/3 yerine TCP üzerinden TLS kullanır.
 - **Android cihaz içi tünel:** Android'in yerel `VpnService` arayüzü, `hevtunnel` (`hev-socks5-tunnel`) ve cihaz içi DPI proxy motoru ile harici sunucu ve root gerekmeden çalışır.
 
@@ -122,7 +138,7 @@ Windows sürücülü modda 443 numaralı portta yalnızca ilk bağlantı paketle
 <details>
 <summary><b>"Bağlı" yazıyor ama bir site açılmıyor.</b></summary>
 
-**Ayarlar → Bağlantıyı tanıla** ekranını (Android'de üstteki nabız simgesini) açıp o sitenin adresini yazın; 4 aşamalı Engel Röntgeni sorunun tam kaynağını gösterir. Windows'ta alternatif yöntem veya muafiyet işe yarıyorsa doğrulanıp tek tıkla uygulanabilir. Doğrudan IP engellerinde VPN gerekir.
+**Ayarlar → Bağlantıyı tanıla** ekranını (Android'de üstteki nabız simgesini) açıp o sitenin adresini yazın; 4 aşamalı Bağlantı Testi sorunun tam kaynağını gösterir. Windows'ta alternatif yöntem veya muafiyet işe yarıyorsa doğrulanıp tek tıkla uygulanabilir. Doğrudan IP engellerinde VPN gerekir.
 </details>
 
 <details>
@@ -140,7 +156,7 @@ DevronDPI bağlıyken bu sorun genellikle düzelir. Ses sunucusunun IP adresi do
 <details>
 <summary><b>Uygulamayı nasıl kaldırırım?</b></summary>
 
-Windows'ta önce Ayarlardan **Başlangıçta çalıştır** seçeneğini kapatın (zamanlanmış görevi ve `Program Files` kopyasını siler), ardından `DevronDPI.exe` dosyasını silin. İsterseniz `%AppData%\DevronDPI` ile `C:\ProgramData\DevronDPI` klasörlerini de silebilirsiniz. Android'de uygulamayı normal şekilde kaldırabilirsiniz.
+Windows’ta zamanlanmış görevleri ve korumalı uygulama kopyasını kaldırmak için Ayarlar bölümünde **Başlangıçta çalıştır** seçeneğini kapatın. DevronDPI’dan çıkıp `DevronDPI.exe` dosyasını silin. İsterseniz `%AppData%\DevronDPI` klasörünü ve kalan `%ProgramFiles%\DevronDPI\WinDivert-<tag>` sürücü klasörlerini de silebilirsiniz. Android’de uygulamayı Ayarlar bölümünden kaldırabilirsiniz.
 </details>
 
 ## Sorun bildirme
