@@ -101,8 +101,8 @@ Kurulum gerektirmez — `DevronDPI.exe` dosyasını çalıştırın ve **BAĞLAN
 ## Gizlilik
 
 - Veri toplanmaz, telemetri bulunmaz. Windows'ta ayarlar ve kayıtlar (`devron.conf`, `devron.log`, `devron-engine.log`, `rules.cache.json`) yalnızca `%AppData%\DevronDPI` (veya taşınabilir kipte uygulama klasörü) içinde, Android'de ise uygulamanın özel depolama alanında tutulur.
-- Bağlantı ve tanılama kontrollerinde test edilen adreslerle yalnızca TLS bağlantı kurulumu ve kısa veri akışı doğrulaması yapılır; kişisel bir veri gönderilmez. Bağlanılan her sitede olduğu gibi karşı sunucu IP adresinizi görür.
-- Üçüncü taraflara yalnızca iki bilgi gider: **DNS sorguları** seçtiğiniz sağlayıcıya (Yandex, OpenDNS, AdGuard, Quad9 veya Cloudflare), **güncelleme ve imzalı kural kontrolleri** ise GitHub sunucularına. Bu hizmetlerin kendi gizlilik politikaları geçerlidir.
+- Bağlantı kontrolleri ve **Bağlantı testi** test edilen adreslerle yalnızca TLS bağlantı kurulumu ve kısa veri akışı doğrulaması yapar. Windows'ta otomatik erişim kontrolleri ayrıca birkaç popüler genel siteye (ör. `discord.com`, `youtube.com`, `x.com`, `wikipedia.org`) bağlanır. Kişisel bir veri gönderilmez; ancak bağlanılan her sitede olduğu gibi karşı sunucu IP adresinizi görür.
+- Üçüncü taraflara yalnızca iki bilgi gider: **DNS sorguları** seçtiğiniz sağlayıcıya (Yandex, OpenDNS, AdGuard, Quad9 veya Cloudflare; DoH ile Otomatik kipte yedek olarak Google da kullanılabilir), **güncelleme ve imzalı kural kontrolleri** ise GitHub sunucularına. Bu hizmetlerin kendi gizlilik politikaları geçerlidir.
 
 ## Güvenlik
 
@@ -136,7 +136,7 @@ Windows sürücülü modda 443 numaralı portta yalnızca ilk bağlantı paketle
 <details>
 <summary><b>"Bağlı" yazıyor ama bir site açılmıyor.</b></summary>
 
-**Ayarlar → Bağlantıyı tanıla** ekranını (Android'de üstteki nabız simgesini) açıp o sitenin adresini yazın; 4 aşamalı Bağlantı Testi sorunun tam kaynağını gösterir. Windows'ta alternatif yöntem veya muafiyet işe yarıyorsa doğrulanıp tek tıkla uygulanabilir. Doğrudan IP engellerinde VPN gerekir.
+**Ayarlar → Bağlantı testi** ekranını (Android'de üstteki nabız simgesini) açıp o sitenin adresini yazın; 4 aşamalı Bağlantı Testi sorunun tam kaynağını gösterir. Windows'ta alternatif yöntem veya muafiyet işe yarıyorsa doğrulanıp tek tıkla uygulanabilir. Doğrudan IP engellerinde VPN gerekir.
 </details>
 
 <details>

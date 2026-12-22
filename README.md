@@ -101,8 +101,8 @@ Standalone **rootless** Material 3 app for **Android 10+** (`3.57 MB` signed APK
 ## Privacy
 
 - No data collection, no telemetry. On Windows, settings and logs (`devron.conf`, `devron.log`, `devron-engine.log`, `rules.cache.json`) stay in `%AppData%\DevronDPI` (or beside the exe in portable mode). On Android, preferences and cached signed rules stay in private app storage.
-- Connection and diagnostic checks only verify the encrypted handshake and initial response with the tested addresses; none of your personal data is sent. As with any connection, those sites see your IP address.
-- Only two things go to third parties: **DNS queries** to the selected provider (Yandex, OpenDNS, AdGuard, Quad9 or Cloudflare) and **update / signed rule checks** to GitHub. Their own privacy policies apply.
+- Connection checks and the **Connection test** only verify the encrypted handshake and initial response with the tested addresses. On Windows, automatic reachability checks also contact a few popular public sites (for example `discord.com`, `youtube.com`, `x.com`, `wikipedia.org`). None of your personal data is sent, but, as with any connection, those sites see your IP address.
+- Only two things go to third parties: **DNS queries** to the selected provider (Yandex, OpenDNS, AdGuard, Quad9 or Cloudflare; in Auto mode with DoH, Google may also be used as a fallback) and **update / signed rule checks** to GitHub. Their own privacy policies apply.
 
 ## Security
 
@@ -122,7 +122,7 @@ DPI systems usually identify the site you're visiting from the SNI field of the 
 
 - **SNI splitting:** the ClientHello is split into separate segments so the DPI never sees the hostname in one piece.
 - **Auto-TTL & smart protection:** on Windows driver mode, the hop distance measured from the server's SYN-ACK is used to tune delivery parameters automatically.
-- **DNS redirection & Encrypted DNS (DoH):** UDP 53 queries are redirected to clean non-standard-port DNS (Yandex :1253, OpenDNS :5353, AdGuard :5353) or tunneled over HTTPS when **Encrypted DNS (DoH)** is enabled on Windows.
+- **DNS redirection & Encrypted DNS (DoH):** UDP 53 queries are redirected to clean non-standard-port DNS (Yandex :1253, OpenDNS :5353, AdGuard :5353) or tunneled over HTTPS when **Encrypted DNS (DoH)** is enabled on Windows and Android.
 - **Anycast bridge:** when `1.1.1.1`, `9.9.9.9`, `208.67.222.222`, `8.8.8.8` or `94.140.14.14` is directly blocked, traffic is routed to an OS-certificate-verified alternative Anycast IP of the same provider.
 - **QUIC blocking:** outbound UDP 443 is dropped, so browsers and Discord fall back from HTTP/3 to TLS over TCP.
 - **Android on-device tunnel:** uses Android's local `VpnService` with `hevtunnel` (`hev-socks5-tunnel`) and an on-device DPI proxy — no external server and no root required.
@@ -136,7 +136,7 @@ On Windows driver mode port 443, only initial handshake packets reach user mode.
 <details>
 <summary><b>It says "Connected" but a site won't open.</b></summary>
 
-Open **Settings → Diagnose connection** (or the pulse icon on Android) and enter that site's address to run the 4-stage Connection X-Ray. On Windows, if an alternative method or exempting the site works, DevronDPI verifies it and offers a one-click fix. Direct IP blocks require a VPN.
+Open **Settings → Connection test** (or the pulse icon on Android) and enter that site's address to run the 4-stage Connection X-Ray. On Windows, if an alternative method or exempting the site works, DevronDPI verifies it and offers a one-click fix. Direct IP blocks require a VPN.
 </details>
 
 <details>
