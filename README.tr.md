@@ -102,7 +102,7 @@ Kurulum gerektirmez — `DevronDPI.exe` dosyasını çalıştırın ve **BAĞLAN
 
 - Veri toplanmaz, telemetri bulunmaz. Windows'ta ayarlar ve kayıtlar (`devron.conf`, `devron.log`, `devron-engine.log`, `rules.cache.json`) yalnızca `%AppData%\DevronDPI` (veya taşınabilir kipte uygulama klasörü) içinde, Android'de ise uygulamanın özel depolama alanında tutulur.
 - Bağlantı kontrolleri ve **Bağlantı testi** test edilen adreslerle yalnızca TLS bağlantı kurulumu ve kısa veri akışı doğrulaması yapar. Windows'ta otomatik erişim kontrolleri ayrıca birkaç popüler genel siteye (ör. `discord.com`, `youtube.com`, `x.com`, `wikipedia.org`) bağlanır. Kişisel bir veri gönderilmez; ancak bağlanılan her sitede olduğu gibi karşı sunucu IP adresinizi görür.
-- Üçüncü taraflara yalnızca iki bilgi gider: **DNS sorguları** seçtiğiniz sağlayıcıya (Yandex, OpenDNS, AdGuard, Quad9 veya Cloudflare; DoH ile Otomatik kipte yedek olarak Google da kullanılabilir), **güncelleme ve imzalı kural kontrolleri** ise GitHub sunucularına. Bu hizmetlerin kendi gizlilik politikaları geçerlidir.
+- Üçüncü taraflara yalnızca iki bilgi gider: **DNS sorguları** seçtiğiniz sağlayıcıya (Yandex, OpenDNS, AdGuard, Quad9 veya Cloudflare; DoH açıkken yedek olarak Google da kullanılabilir), **güncelleme ve imzalı kural kontrolleri** ise GitHub sunucularına. Bu hizmetlerin kendi gizlilik politikaları geçerlidir.
 
 ## Güvenlik
 

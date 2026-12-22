@@ -102,7 +102,7 @@ Standalone **rootless** Material 3 app for **Android 10+** (`3.57 MB` signed APK
 
 - No data collection, no telemetry. On Windows, settings and logs (`devron.conf`, `devron.log`, `devron-engine.log`, `rules.cache.json`) stay in `%AppData%\DevronDPI` (or beside the exe in portable mode). On Android, preferences and cached signed rules stay in private app storage.
 - Connection checks and the **Connection test** only verify the encrypted handshake and initial response with the tested addresses. On Windows, automatic reachability checks also contact a few popular public sites (for example `discord.com`, `youtube.com`, `x.com`, `wikipedia.org`). None of your personal data is sent, but, as with any connection, those sites see your IP address.
-- Only two things go to third parties: **DNS queries** to the selected provider (Yandex, OpenDNS, AdGuard, Quad9 or Cloudflare; in Auto mode with DoH, Google may also be used as a fallback) and **update / signed rule checks** to GitHub. Their own privacy policies apply.
+- Only two things go to third parties: **DNS queries** to the selected provider (Yandex, OpenDNS, AdGuard, Quad9 or Cloudflare; with DoH on, Google may also be used as a fallback) and **update / signed rule checks** to GitHub. Their own privacy policies apply.
 
 ## Security
 
