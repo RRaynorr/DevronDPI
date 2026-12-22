@@ -4,9 +4,14 @@
 
 🇬🇧 **English** &nbsp;|&nbsp; 🇹🇷 [Türkçe](README.tr.md) &nbsp;·&nbsp; 💻 [Windows](#windows-devrondpiexe) &nbsp;|&nbsp; 📱 [Android](#android-devrondpiapk)
 
-[![Windows](https://img.shields.io/badge/WINDOWS-10%2F11%20x64%20%26%20ARM64-0078D6?style=for-the-badge&logo=windows11&logoColor=white)](../../releases/latest) [![Android](https://img.shields.io/badge/ANDROID-10%2B%20Rootless-3DDC84?style=for-the-badge&logo=android&logoColor=black)](../../releases/latest) [![Release](https://img.shields.io/github/v/release/RRaynorr/DevronDPI?style=for-the-badge&logo=github&label=RELEASE&color=10B981)](../../releases/latest) [![Downloads](https://img.shields.io/github/downloads/RRaynorr/DevronDPI/total?style=for-the-badge&label=DOWNLOADS&color=E11D48)](../../releases)
+[![Windows](https://img.shields.io/badge/WINDOWS-10%2F11%20x64%20%26%20ARM64-0078D6?style=for-the-badge&logo=windows11&logoColor=white)](../../releases/latest) [![Android](https://img.shields.io/badge/ANDROID-10%2B%20Rootless-3DDC84?style=for-the-badge&logo=android&logoColor=black)](../../releases/latest) [![Release](https://img.shields.io/github/v/release/RRaynorr/DevronDPI?style=for-the-badge&logo=github&label=RELEASE&color=10B981)](../../releases/latest) [![Downloads](https://img.shields.io/github/downloads/RRaynorr/DevronDPI/total?style=for-the-badge&label=DOWNLOADS&color=E11D48)](../../releases) [![Kaspersky OpenTIP](https://img.shields.io/badge/Kaspersky-OpenTIP_Analysis-009982?style=for-the-badge)](https://opentip.kaspersky.com/E37011E5820B0C51F5B9729BCFBDADBAD64D8452E8613306E397F9044E947139/?tab=upload)
 
 **[⬇ Download the latest release (Windows `.exe` & Android `.apk`)](../../releases/latest)**
+
+> [!NOTE]
+> **Security & Kaspersky Analysis (Windows v1.5)**
+> Current `DevronDPI.exe` SHA-256: `e37011e5820b0c51f5b9729bcfbdadbad64d8452e8613306e397f9044e947139` — [View in Kaspersky OpenTIP](https://opentip.kaspersky.com/E37011E5820B0C51F5B9729BCFBDADBAD64D8452E8613306E397F9044E947139/?tab=upload).
+> Because the executable is unsigned and bundles the Microsoft-signed `WinDivert` driver, some scanners may show heuristic or `RiskTool` warnings (false positives). In a written review of an earlier v1.5 submission, Kaspersky malware analyst Anastasiya Makarova confirmed the software is legitimate and not malicious; `not-a-virus:HEUR:RiskTool.Multi.WinDivert.gen` may still appear due to WinDivert's packet handling capabilities.
 
 ---
 
@@ -14,11 +19,14 @@
 
 Nothing to install — run `DevronDPI.exe` and press **CONNECT**. Works on **Windows 10/11 x64** and **Windows ARM64**.
 
-| Connected | In-App Settings |
-|:---:|:---:|
-| <img src="docs/connected-en.png" width="300" alt="Windows connected screen"> | <img src="docs/settings-en.png" width="300" alt="Windows in-app Settings screen"> |
-| **Logs & Live Metrics** | **Light Theme** |
-| <img src="docs/logs-en.png" width="300" alt="Windows Logs screen"> | <img src="docs/light-theme-en.png" width="300" alt="Windows Light theme"> |
+| Connected | Logs & Live Metrics | Light Theme |
+|:---:|:---:|:---:|
+| <img src="docs/connected-en.png" width="250" alt="Windows connected screen"> | <img src="docs/logs-en.png" width="250" alt="Windows Logs screen"> | <img src="docs/light-theme-en.png" width="250" alt="Windows Light theme"> |
+
+<details>
+<summary><b>View In-App Settings screenshot</b></summary>
+<p align="center"><img src="docs/settings-en.png" width="320" alt="Windows in-app Settings screen"></p>
+</details>
 
 ### Key features (Windows)
 
@@ -99,21 +107,7 @@ Standalone **rootless** Material 3 app for **Android 10+** (`3.57 MB` signed APK
 - **The Windows exe isn't code-signed yet,** so you may see a Windows SmartScreen or "Unknown publisher" warning. Only download it from the [releases](../../releases) page and compare the SHA-256 hash with the release notes.
 - **WinDivert on Windows.** DevronDPI extracts the embedded driver files to `%ProgramFiles%\DevronDPI\WinDivert-<tag>`, which inherits Windows permissions from Program Files. The separate `WinDivert` folder is reserved for administrator-provided replacements.
 - **Conflicting DPI services.** DevronDPI only reports conflicts. Click the warning for details. To resolve a conflict, stop the listed services in Windows Services (`services.msc`) and use the corresponding applications’ uninstallers to remove them.
-- **Antivirus false positives.** Because the Windows executable is unsigned and bundles the Microsoft-signed `WinDivert` network packet driver (also used by GoodbyeDPI), some antivirus engines and online scanners may flag it as if it were malware with generic heuristic or `RiskTool` labels (such as `RiskTool.WinDivert`, `Trojan`/`Agent`, `MalwareX-gen`, or `Wacatac`). These are false positives — DevronDPI is not malware and does not collect or exfiltrate data. If an antivirus blocks the driver, you can switch to **System Proxy Mode** in Settings.
-
-### Kaspersky review of an earlier Windows v1.5 build
-
-This review covers only the earlier executable with SHA-256 starting with A521975E. It does not cover later builds.
-
-[![Kaspersky OpenTIP](https://img.shields.io/badge/Kaspersky-Analyst_Reviewed-009982?style=flat-square)](https://opentip.kaspersky.com/A521975E67D7DCF6469165184648E8F868CD21771F52A593DEF1B8850EE35880/?tab=upload)
-
-Following a submission for review, Kaspersky malware analyst Anastasiya Makarova confirmed in writing that the submitted software is legitimate and is not identified as malicious.
-
-Kaspersky considers the classification `not-a-virus:HEUR:RiskTool.Multi.WinDivert.gen` correct, so the RiskTool warning may still appear due to WinDivert's network packet handling capabilities.
-
-The reviewed Windows v1.5 executable has SHA-256 `a521975e67d7dcf6469165184648e8f868cd21771f52a593def1b8850ee35880`.
-
-[View the file in Kaspersky OpenTIP](https://opentip.kaspersky.com/A521975E67D7DCF6469165184648E8F868CD21771F52A593DEF1B8850EE35880/?tab=upload)
+- **Antivirus false positives.** Because the Windows executable is unsigned and bundles the Microsoft-signed `WinDivert` network packet driver (also used by GoodbyeDPI), some antivirus engines and online scanners may flag it as if it were malware with generic heuristic or `RiskTool` labels (such as `RiskTool.WinDivert`, `Trojan`/`Agent`, `MalwareX-gen`, or `Wacatac`). These are false positives — DevronDPI is not malware and does not collect or exfiltrate data. If an antivirus blocks the driver, you can switch to **System Proxy Mode** in Settings. See the [Kaspersky OpenTIP analysis](https://opentip.kaspersky.com/E37011E5820B0C51F5B9729BCFBDADBAD64D8452E8613306E397F9044E947139/?tab=upload) for the current Windows v1.5 executable (`e37011e5820b0c51f5b9729bcfbdadbad64d8452e8613306e397f9044e947139`).
 
 To report a vulnerability, see [SECURITY.md](SECURITY.md).
 

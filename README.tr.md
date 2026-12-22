@@ -4,9 +4,14 @@
 
 🇬🇧 [English](README.md) &nbsp;|&nbsp; 🇹🇷 **Türkçe** &nbsp;·&nbsp; 💻 [Windows](#windows-devrondpiexe) &nbsp;|&nbsp; 📱 [Android](#android-devrondpiapk)
 
-[![Windows](https://img.shields.io/badge/WINDOWS-10%2F11%20x64%20%26%20ARM64-0078D6?style=for-the-badge&logo=windows11&logoColor=white)](../../releases/latest) [![Android](https://img.shields.io/badge/ANDROID-10%2B%20Root'suz-3DDC84?style=for-the-badge&logo=android&logoColor=black)](../../releases/latest) [![Sürüm](https://img.shields.io/github/v/release/RRaynorr/DevronDPI?style=for-the-badge&logo=github&label=S%C3%9CR%C3%9CM&color=10B981)](../../releases/latest) [![İndirme](https://img.shields.io/github/downloads/RRaynorr/DevronDPI/total?style=for-the-badge&label=%C4%B0ND%C4%B0RME&color=E11D48)](../../releases)
+[![Windows](https://img.shields.io/badge/WINDOWS-10%2F11%20x64%20%26%20ARM64-0078D6?style=for-the-badge&logo=windows11&logoColor=white)](../../releases/latest) [![Android](https://img.shields.io/badge/ANDROID-10%2B%20Root'suz-3DDC84?style=for-the-badge&logo=android&logoColor=black)](../../releases/latest) [![Sürüm](https://img.shields.io/github/v/release/RRaynorr/DevronDPI?style=for-the-badge&logo=github&label=S%C3%9CR%C3%9CM&color=10B981)](../../releases/latest) [![İndirme](https://img.shields.io/github/downloads/RRaynorr/DevronDPI/total?style=for-the-badge&label=%C4%B0ND%C4%B0RME&color=E11D48)](../../releases) [![Kaspersky OpenTIP](https://img.shields.io/badge/Kaspersky-OpenTIP_Analizi-009982?style=for-the-badge)](https://opentip.kaspersky.com/E37011E5820B0C51F5B9729BCFBDADBAD64D8452E8613306E397F9044E947139/?tab=upload)
 
 **[⬇ Son sürümü indir (Windows `.exe` ve Android `.apk`)](../../releases/latest)**
+
+> [!NOTE]
+> **Güvenlik ve Kaspersky Analizi (Windows v1.5)**
+> Güncel `DevronDPI.exe` SHA-256: `e37011e5820b0c51f5b9729bcfbdadbad64d8452e8613306e397f9044e947139` — [Kaspersky OpenTIP üzerinde görüntüle](https://opentip.kaspersky.com/E37011E5820B0C51F5B9729BCFBDADBAD64D8452E8613306E397F9044E947139/?tab=upload).
+> Dosya dijital imzasız olduğu ve Microsoft imzalı `WinDivert` sürücüsünü barındırdığı için bazı tarayıcılar sezgisel veya `RiskTool` uyarıları (yanlış alarm) gösterebilir. Kaspersky zararlı yazılım analisti Anastasiya Makarova, incelemeye gönderilen önceki v1.5 sürümünün meşru olduğunu ve zararlı olarak tanımlanmadığını yazılı olarak teyit etti; `not-a-virus:HEUR:RiskTool.Multi.WinDivert.gen` uyarısı WinDivert'in paket işleme yeteneğinden dolayı görünmeye devam edebilir.
 
 ---
 
@@ -14,11 +19,14 @@
 
 Kurulum gerektirmez — `DevronDPI.exe` dosyasını çalıştırın ve **BAĞLAN** düğmesine basın. **Windows 10/11 x64** ve **Windows ARM64** üzerinde çalışır.
 
-| Bağlı | Uygulama İçi Ayarlar |
-|:---:|:---:|
-| <img src="docs/baglandi.png" width="300" alt="Windows bağlı ekranı"> | <img src="docs/ayarlar.png" width="300" alt="Windows uygulama içi Ayarlar ekranı"> |
-| **Kayıtlar ve Canlı Sayaçlar** | **Açık Tema** |
-| <img src="docs/kayitlar.png" width="300" alt="Windows Kayıtlar ekranı"> | <img src="docs/acik-tema.png" width="300" alt="Windows Açık tema"> |
+| Bağlı | Kayıtlar ve Canlı Sayaçlar | Açık Tema |
+|:---:|:---:|:---:|
+| <img src="docs/baglandi.png" width="250" alt="Windows bağlı ekranı"> | <img src="docs/kayitlar.png" width="250" alt="Windows Kayıtlar ekranı"> | <img src="docs/acik-tema.png" width="250" alt="Windows Açık tema"> |
+
+<details>
+<summary><b>Uygulama içi Ayarlar ekran görüntüsünü göster</b></summary>
+<p align="center"><img src="docs/ayarlar.png" width="320" alt="Windows uygulama içi Ayarlar ekranı"></p>
+</details>
 
 ### Öne çıkan özellikler (Windows)
 
@@ -99,21 +107,7 @@ Kurulum gerektirmez — `DevronDPI.exe` dosyasını çalıştırın ve **BAĞLAN
 - **Windows uygulaması henüz dijital imzalı değildir.** Bu nedenle Windows SmartScreen ya da "Yayıncı bilinmiyor" uyarısı görünebilir. Uygulamayı yalnızca [sürümler](../../releases) sayfasından indirin ve SHA-256 özetini sürüm notlarıyla karşılaştırın.
 - **Windows’ta WinDivert.** DevronDPI gömülü sürücü dosyalarını `%ProgramFiles%\DevronDPI\WinDivert-<tag>` klasörüne çıkarır. Bu klasör Program Files izinlerini devralır. Ayrı `WinDivert` klasörü, yöneticinin sağladığı alternatif dosyalara ayrılmıştır.
 - **Çakışan DPI servisleri.** DevronDPI yalnızca uyarı gösterir. Ayrıntılar için uyarıya tıklayın. Çakışmayı gidermek için listelenen servisleri Windows Hizmetler (`services.msc`) üzerinden durdurun ve ilgili uygulamaları kendi kaldırıcılarıyla kaldırın.
-- **Antivirüs yanlış alarmları (false positive).** Windows uygulaması henüz dijital kod imzası taşımadığı ve GoodbyeDPI'ın da kullandığı Microsoft imzalı `WinDivert` ağ sürücüsünü içerdiği için bazı antivirüs programları veya çevrimiçi tarayıcılar dosyayı virüs varmış gibi (`RiskTool.WinDivert`, `Trojan`/`Agent`, `MalwareX-gen`, `Wacatac` vb.) genel sezgisel uyarılarla işaretleyebilir. Bunlar yanlış pozitif uyarılardır; DevronDPI zararlı yazılım değildir ve veri toplamaz ya da dışarı sızdırmaz. Antivirüs sürücüyü engellerse Ayarlar üzerinden **Sistem Proxy Modu**'nu kullanabilirsiniz.
-
-### Önceki Windows v1.5 derlemesinin Kaspersky incelemesi
-
-Bu inceleme yalnızca SHA-256 özeti A521975E ile başlayan eski EXE dosyasını kapsar. Sonraki derlemeler için geçerli değildir.
-
-[![Kaspersky OpenTIP](https://img.shields.io/badge/Kaspersky-Analist_%C4%B0ncelemesi-009982?style=flat-square)](https://opentip.kaspersky.com/A521975E67D7DCF6469165184648E8F868CD21771F52A593DEF1B8850EE35880/?tab=upload)
-
-İnceleme başvurumuzun ardından Kaspersky zararlı yazılım analisti Anastasiya Makarova, incelemeye gönderilen yazılımın meşru olduğunu ve zararlı yazılım olarak tanımlanmadığını yazılı olarak teyit etti.
-
-Kaspersky, `not-a-virus:HEUR:RiskTool.Multi.WinDivert.gen` sınıflandırmasını doğru kabul ettiğinden WinDivert'in ağ paketlerini işleme yetenekleri nedeniyle RiskTool uyarısı görünmeye devam edebilir.
-
-İncelenen Windows v1.5 çalıştırılabilir dosyasının SHA-256 özeti `a521975e67d7dcf6469165184648e8f868cd21771f52a593def1b8850ee35880` değerindedir.
-
-[Dosyayı Kaspersky OpenTIP üzerinde görüntüleyin](https://opentip.kaspersky.com/A521975E67D7DCF6469165184648E8F868CD21771F52A593DEF1B8850EE35880/?tab=upload)
+- **Antivirüs yanlış alarmları (false positive).** Windows uygulaması henüz dijital kod imzası taşımadığı ve GoodbyeDPI'ın da kullandığı Microsoft imzalı `WinDivert` ağ sürücüsünü içerdiği için bazı antivirüs programları veya çevrimiçi tarayıcılar dosyayı virüs varmış gibi (`RiskTool.WinDivert`, `Trojan`/`Agent`, `MalwareX-gen`, `Wacatac` vb.) genel sezgisel uyarılarla işaretleyebilir. Bunlar yanlış pozitif uyarılardır; DevronDPI zararlı yazılım değildir ve veri toplamaz ya da dışarı sızdırmaz. Antivirüs sürücüyü engellerse Ayarlar üzerinden **Sistem Proxy Modu**'nu kullanabilirsiniz. Güncel Windows v1.5 çalıştırılabilir dosyasının (`e37011e5820b0c51f5b9729bcfbdadbad64d8452e8613306e397f9044e947139`) [Kaspersky OpenTIP analizine](https://opentip.kaspersky.com/E37011E5820B0C51F5B9729BCFBDADBAD64D8452E8613306E397F9044E947139/?tab=upload) sayfanın üst kısmından ulaşabilirsiniz.
 
 Güvenlik açığı bildirmek için [SECURITY.md](SECURITY.md) dosyasını inceleyin.
 
