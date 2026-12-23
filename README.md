@@ -6,15 +6,15 @@
 
 [![Windows](https://img.shields.io/badge/WINDOWS-10%2F11%20x64%20%26%20ARM64-0078D6?style=for-the-badge&logo=windows11&logoColor=white)](../../releases/latest) [![Android](https://img.shields.io/badge/ANDROID-10%2B%20Rootless-3DDC84?style=for-the-badge&logo=android&logoColor=black)](../../releases/latest) [![Release](https://img.shields.io/github/v/release/RRaynorr/DevronDPI?style=for-the-badge&logo=github&label=RELEASE&color=10B981)](../../releases/latest) [![Downloads](https://img.shields.io/github/downloads/RRaynorr/DevronDPI/total?style=for-the-badge&label=DOWNLOADS&color=E11D48)](../../releases)
 
-[![Kaspersky OpenTIP (Windows)](https://img.shields.io/badge/Kaspersky-OpenTIP_Analysis_%28Windows%29-009982?style=for-the-badge)](https://opentip.kaspersky.com/B40F5FE4F2ACA574C12E961F29636BA05AFF998FDD934AD9324C5EA7CA04AF28/?tab=upload) [![Kaspersky OpenTIP (Android)](https://img.shields.io/badge/Kaspersky-OpenTIP_Analysis_%28Android%29-009982?style=for-the-badge)](https://opentip.kaspersky.com/8B8A48BC5525A509296787E212960492288E23830F5EAA52E30A200C07280EED/?tab=upload)
+[![Kaspersky OpenTIP (Windows)](https://img.shields.io/badge/Kaspersky-OpenTIP_Analysis_%28Windows%29-009982?style=for-the-badge)](https://opentip.kaspersky.com/4A0F08429A81410417863F344B1CFBF3A6F3922E5320E937A32B2B4BF38EF728/?tab=upload) [![Kaspersky OpenTIP (Android)](https://img.shields.io/badge/Kaspersky-OpenTIP_Analysis_%28Android%29-009982?style=for-the-badge)](https://opentip.kaspersky.com/B7986E028E1C62A17DF4D422B1642A0C5A57B63F9BE28DE5C4DCDD08CEC72F6D/?tab=upload)
 
 **[⬇ Download the latest release (Windows `.exe` & Android `.apk`)](../../releases/latest)**
 
 > [!NOTE]
-> **Security & Kaspersky Analysis (Windows v1.5 & Android)**
+> **Security & Kaspersky Analysis (Windows v1.5.1 & Android)**
 >
-> Current `DevronDPI.exe` SHA-256: `b40f5fe4f2aca574c12e961f29636ba05aff998fdd934ad9324c5ea7ca04af28` — [View in Kaspersky OpenTIP](https://opentip.kaspersky.com/B40F5FE4F2ACA574C12E961F29636BA05AFF998FDD934AD9324C5EA7CA04AF28/?tab=upload).  
-> Current `DevronDPI.apk` SHA-256: `8b8a48bc5525a509296787e212960492288e23830f5eaa52e30a200c07280eed` — [View in Kaspersky OpenTIP](https://opentip.kaspersky.com/8B8A48BC5525A509296787E212960492288E23830F5EAA52E30A200C07280EED/?tab=upload).  
+> Current `DevronDPI.exe` SHA-256: `4a0f08429a81410417863f344b1cfbf3a6f3922e5320e937a32b2b4bf38ef728` — [View in Kaspersky OpenTIP](https://opentip.kaspersky.com/4A0F08429A81410417863F344B1CFBF3A6F3922E5320E937A32B2B4BF38EF728/?tab=upload).  
+> Current `DevronDPI.apk` SHA-256: `b7986e028e1c62a17df4d422b1642a0c5a57b63f9be28de5c4dcdd08cec72f6d` — [View in Kaspersky OpenTIP](https://opentip.kaspersky.com/B7986E028E1C62A17DF4D422B1642A0C5A57B63F9BE28DE5C4DCDD08CEC72F6D/?tab=upload).  
 > Because the executable is unsigned and bundles the Microsoft-signed `WinDivert` driver, some scanners may show heuristic or `RiskTool` warnings (false positives). In a written review of an earlier v1.5 submission, Kaspersky malware analyst Anastasiya Makarova confirmed the software is legitimate and not malicious; `not-a-virus:HEUR:RiskTool.Multi.WinDivert.gen` may still appear due to WinDivert's packet handling capabilities.
 
 ---
