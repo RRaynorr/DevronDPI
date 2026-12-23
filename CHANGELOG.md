@@ -4,15 +4,13 @@
 
 ### English
 **Fixes**
-- **Reliable in-app updates while connected (Windows):** Starting an update now cancels active auto-connect/watchdog work, cleanly stops the running engine and shuts down the elevated background host before downloading and swapping the executable; locked leftover `.old` backups are handled safely with a unique backup fallback and cleaned up on next launch.
-- **High-DPI title bar layout fix (1440p / 2K / 4K):** Fixed the `DEVRON DPI` title bar wordmark overlapping the Settings icon on 1440p, 4K and mixed-DPI multi-monitor setups by scaling brand typography in window-monitor pixel units and fitting it against the actual paint surface.
-- **Multi-resolution DPI layout tests:** Added automated unit tests validating title bar clearance, button ordering and window fit across 1080p, 1440p (2K) and 2160p (4K) resolutions and 100%–200% DPI scales.
+- **In-app updates while connected (Windows):** Fixed update failures when connected by canceling active auto-connect/watchdog work, cleanly stopping the running engine and elevated background host before downloading, and handling locked leftover `.old` backups safely.
+- **High-DPI title bar layout (1440p / 2K / 4K):** Fixed the `DEVRON DPI` title bar wordmark overlapping the Settings icon on 1440p, 4K and mixed-DPI multi-monitor setups by scaling brand typography in window-monitor pixel units.
 
 ### Türkçe
 **Düzeltmeler**
-- **Bağlıyken sorunsuz uygulama içi güncelleme (Windows):** Güncelleme başlatıldığında devam eden otomatik bağlanma/watchdog durdurulur, aktif motor ve yükseltilmiş arka plan süreci indirme ve dosya değişimi öncesinde temizce kapatılır; önceki sürümden kilitli kalan `.old` yedekleri benzersiz yedek adıyla güvenle aşılır ve sonraki açılışta temizlenir.
-- **Yüksek DPI başlık çubuğu düzeltmesi (1440p / 2K / 4K):** 1440p, 4K ve farklı ölçekli çoklu monitörlerde `DEVRON DPI` yazısının ayarlar simgesinin üstüne binmesi, marka yazı tipini pencere monitörü piksel biriminde ölçekleyip gerçek çizim yüzeyinde sığdırarak giderildi.
-- **Çoklu çözünürlük DPI düzen testleri:** 1080p, 1440p (2K) ve 2160p (4K) ekran çözünürlükleri ile %100–%200 DPI ölçeklerinde başlık boşluğu, buton sırası ve pencere sığmasını doğrulayan otomatik birim testleri eklendi.
+- **Bağlıyken uygulama içi güncelleme (Windows):** Bağlıyken güncelleme yaparken yaşanan hata giderildi; indirme öncesinde devam eden otomatik bağlanma/watchdog durdurulur, aktif motor ve yükseltilmiş arka plan süreci temizce kapatılır, kilitli kalan eski `.old` yedekleri güncellemeyi engellemez.
+- **Yüksek DPI başlık çubuğu (1440p / 2K / 4K):** 1440p, 4K ve farklı ölçekli çoklu monitörlerde `DEVRON DPI` yazısının ayarlar simgesiyle çakışması giderildi.
 
 ## 1.5 — 2026-12-22
 
